@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shen Tattoo & Piercing | Payment</title>
+  <meta name="description" content="Secure payment for booking deposits and services.">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet">
+
+  <link rel="icon" href="assets/logo.jpg">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- PayHere JS SDK (frontend part) -->
+  <script type="text/javascript" src="https://www.payhere.lk/lib/payhere.js"></script>
+
+  <style>
+    /* small page helpers (keeps your site style) */
+    .pay-page {
+      padding-top: 92px;
+      padding-bottom: 40px;
+      background: linear-gradient(180deg, rgba(250,250,250,1), rgba(245,245,245,1));
+      min-height: 100vh;
+    }
+    .pay-card {
+      border: 1px solid rgba(0,0,0,.08);
+      border-radius: 22px;
+      background: rgba(255,255,255,.9);
+      box-shadow: 0 18px 45px rgba(0,0,0,.08);
+      overflow: hidden;
+    }
+    .pay-head {
+      padding: 18px 20px;
+      border-bottom: 1px solid rgba(0,0,0,.06);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .pay-head h1 { margin: 0; font-size: 34px; line-height: 1.05; }
+    .pay-head p { margin: 0; }
+    .pay-grid {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 0;
+    }
+    @media (max-width: 980px) {
+      .pay-grid { grid-template-columns: 1fr; }
+    }
+    .pay-left {
+      padding: 22px;
+    }
+    .pay-right {
+      padding: 22px;
+      border-left: 1px solid rgba(0,0,0,.06);
+      background: rgba(250,250,250,.65);
+    }
+    @media (max-width: 980px) {
+      .pay-right { border-left: none; border-top: 1px solid rgba(0,0,0,.06); }
+    }
+    .pay-visual img {
+      width: min(320px, 100%);
+      height: auto;
+      object-fit: contain;
+      border-radius: 16px;
+      filter: drop-shadow(0 16px 32px rgba(0,0,0,.14));
+      display: block;
+      margin-inline: auto;
+    }
+    .note-box {
+      margin-top: 12px;
+      padding: 12px 14px;
+      border-radius: 14px;
+      border: 1px dashed rgba(0,0,0,.15);
+      background: rgba(255,255,255,.7);
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header (matches your site) -->
+  <header class="topbar" id="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="index.html" aria-label="Shen Tattoo & Piercing">
+        <img class="brand-logo" src="assets/logo-removebg-preview.png" alt="Shen Tattoo logo">
+        <div class="brand-text">
+          <span class="brand-name">SHEN TATTOO</span>
+          <span class="brand-sub">Tattoo • Piercing • Coverup</span>
+        </div>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="#pay" class="btn btn-sm nav-cta">Pay Now</a>
+      </nav>
+
+      <!-- Mobile button (optional, only if you use same JS) -->
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile drawer (optional) -->
+    <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+      <div class="mobile-nav-card">
+        <div class="mobile-nav-head">
+          <span class="mobile-title">Menu</span>
+          <button class="mobile-close" id="navClose" aria-label="Close menu">
+            <i class="ri-close-line"></i>
+          </button>
+        </div>
+
+        <div class="mobile-links">
+          <a href="index.html" class="m-link">Home</a>
+          <a href="#pay" class="m-link">Pay Now</a>
+          <a href="index.html#contact" class="btn nav-mobile-cta">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- PAYMENT PAGE -->
+  <main class="pay-page" id="pay">
+    <div class="container">
+      <div class="pay-card">
+        <div class="pay-head">
+          <div>
+            <h1 class="h1" style="margin:0;">Make a Payment</h1>
+            <p class="muted">Pay your booking deposit or service amount securely.</p>
+          </div>
+          <a class="btn btn-ghost" href="index.html#contact">
+            <i class="ri-arrow-left-line"></i> Back
+          </a>
+        </div>
+
+        <div class="pay-grid">
+          <!-- Left: Form -->
+          <div class="pay-left">
+            <form id="payForm" class="contact-form" novalidate>
+              <div class="grid-2">
+                <label>Full Name
+                  <input name="name" required placeholder="e.g., Your Name" />
+                </label>
+                <label>Email
+                  <input type="email" name="email" required placeholder="your@email.com" />
+                </label>
+              </div>
+
+              <div class="grid-2">
+                <label>Phone / WhatsApp
+                  <input name="phone" required placeholder="+94 ..." />
+                </label>
+                <label>Amount (LKR)
+                  <input name="amount" required inputmode="decimal" placeholder="e.g., 2500.00" />
+                </label>
+              </div>
+
+              <label>Purpose
+                <input name="items" required placeholder="Booking Deposit / Tattoo / Piercing" />
+              </label>
+
+              <div class="actions">
+                <button class="btn btn-whatsapp" type="submit">
+                  <i class="ri-secure-payment-line" aria-hidden="true"></i> Pay Now
+                </button>
+                <a class="btn btn-ghost" href="https://wa.me/94769969918" target="_blank" rel="noopener">
+                  <i class="ri-whatsapp-line"></i> WhatsApp
+                </a>
+              </div>
+
+              <div id="payStatus" class="form-status" aria-live="polite"></div>
+
+            </form>
+          </div>
+
+          <!-- Right: Info + Image -->
+          <aside class="pay-right">
+            <h3 style="margin:0 0 10px;">Payment Info</h3>
+            <ul class="ticks" style="margin:0;">
+              <li>Pay online for deposits & services</li>
+              <li>After payment, we confirm your booking</li>
+              <li>Need help? WhatsApp us anytime</li>
+            </ul>
+
+            <div style="margin-top:14px;">
+              <a class="btn btn-whatsapp" href="https://wa.me/94769969918" target="_blank" rel="noopener" style="width:100%; justify-content:center;">
+                <i class="ri-whatsapp-line"></i> WhatsApp Support
+              </a>
+            </div>
+
+           
+          </aside>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer (simple) -->
+  <footer class="ft" id="footer">
+    <div class="ft__bottom">
+      <div class="container ft__bottomRow">
+        <p class="ft__copy">© <span id="year"></span> Shen Tattoo & Piercing. All rights reserved.</p>
+        <p class="ft__credit">
+          Crafted by <a href="https://auricodesolutions.com" target="_blank" rel="noopener">Auricode Solutions</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // ✅ PayHere callbacks
+    if (typeof payhere !== "undefined") {
+      payhere.onCompleted = function(orderId) {
+        document.getElementById("payStatus").textContent = "✅ Payment completed. Order ID: " + orderId;
+      };
+      payhere.onDismissed = function() {
+        document.getElementById("payStatus").textContent = "⚠️ Payment dismissed.";
+      };
+      payhere.onError = function(error) {
+        document.getElementById("payStatus").textContent = "❌ Payment error: " + error;
+      };
+    }
+
+    // ✅ Start payment
+    document.getElementById("payForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+
+      const statusEl = document.getElementById("payStatus");
+      statusEl.textContent = "";
+
+      const fd = new FormData(e.target);
+      const fullName = (fd.get("name") || "").toString().trim();
+      const email = (fd.get("email") || "").toString().trim();
+      const phone = (fd.get("phone") || "").toString().trim();
+      const items = (fd.get("items") || "").toString().trim();
+      const amountRaw = (fd.get("amount") || "").toString().trim();
+
+      if (!fullName || !email || !phone || !items || !amountRaw) {
+        statusEl.textContent = "Please fill all fields.";
+        return;
+      }
+
+      const amount = Number(amountRaw.replace(/,/g, "")).toFixed(2);
+      if (!isFinite(Number(amount)) || Number(amount) <= 0) {
+        statusEl.textContent = "Enter a valid amount.";
+        return;
+      }
+
+      const orderId = "SHEN-" + Date.now();
+      const currency = "LKR";
+
+      // ⚠️ Needs backend to generate hash securely
+      let hash = "";
+      try {
+        const res = await fetch("/payhere-hash", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ order_id: orderId, amount, currency })
+        });
+        const data = await res.json();
+        hash = data.hash;
+        if (!hash) throw new Error("Missing hash");
+      } catch (err) {
+        statusEl.textContent = "Hash not found. Add backend endpoint /payhere-hash to generate secure hash.";
+        return;
+      }
+
+      const parts = fullName.split(" ");
+      const first_name = parts.shift() || fullName;
+      const last_name = parts.join(" ") || "-";
+
+      const payment = {
+        sandbox: true,          // set false for live
+        merchant_id: "121XXXX", // ✅ replace with your merchant_id
+        return_url: window.location.href,
+        cancel_url: window.location.href,
+        notify_url: "https://yourdomain.com/payhere-notify", // ✅ must be public in live
+        order_id: orderId,
+        items,
+        amount,
+        currency,
+        hash,
+        first_name,
+        last_name,
+        email,
+        phone,
+        address: "Panadura",
+        city: "Panadura",
+        country: "Sri Lanka"
+      };
+
+      payhere.startPayment(payment);
+    });
+  </script>
+
+  <!-- If your script.js controls mobile menu, keep it -->
+  <script src="script.js"></script>
+</body>
+</html>
