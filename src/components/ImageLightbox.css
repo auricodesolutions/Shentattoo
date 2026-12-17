@@ -1,0 +1,39 @@
+/* ImageLightbox styles. */
+.lightbox {
+  max-width: 850px;
+  width: max-content;
+}
+
+.lightbox img {
+  max-height: 72svh;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.lightbox p {
+  margin: 18px 0 0;
+  font-size: 13px;
+}
+
+.lightbox p span {
+  float: right;
+  color: var(--gold);
+  margin-left: 30px;
+  font-size: 10px;
+}
+
+@media (max-width:760px) {
+  .lightbox {
+    padding: 35px 15px 20px;
+    max-width: 94vw;
+  }
+
+}
+
+@media (max-width:760px) {
+  .lightbox p {
+    font-size: 11px;
+  }
+
+}
+

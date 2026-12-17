@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.local
+.npm-cache/
+.video-tools/
+
+storage/*.sqlite*
+uploads/admin/

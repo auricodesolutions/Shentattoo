@@ -1,0 +1,60 @@
+Generated with built-in image_gen. Concept catalogue and worn styling previews for the frontend.
+star-stud.png
+Use case: product-mockup. Square premium ecommerce studio product photograph of exactly one small polished silver five-point solid star flat-back labret stud. Isolated centered on clean warm ivory white background, generous margins, subtle grounding shadow, polished silver and clear stone details, soft diffused light, crisp macro detail. Three-quarter view showing the design. Product occupies 60 percent of frame. No people, no props, no text, no watermark.
+
+star-stud-worn.png
+Use case: product-mockup. Square premium ecommerce styling photograph of an adult woman wearing small polished silver five-point solid star flat-back labret stud in her earlobe. Close-up crop of relevant ear or nose anatomy, hair pulled back, no other jewellery. Show jewellery worn naturally at small realistic scale, natural skin texture, soft warm diffused studio light, ivory backdrop. Exact design described, sharp focus on jewellery. No text, no watermark. Photorealistic commercial fashion photo.
+
+moon-stud.png
+Use case: product-mockup. Square premium ecommerce studio product photograph of exactly one small polished silver crescent moon flat-back labret stud. Isolated centered on clean warm ivory white background, generous margins, subtle grounding shadow, polished silver and clear stone details, soft diffused light, crisp macro detail. Three-quarter view showing the design. Product occupies 60 percent of frame. No people, no props, no text, no watermark.
+
+moon-stud-worn.png
+Use case: product-mockup. Square premium ecommerce styling photograph of an adult woman wearing small polished silver crescent moon flat-back labret stud in her earlobe. Close-up crop of relevant ear or nose anatomy, hair pulled back, no other jewellery. Show jewellery worn naturally at small realistic scale, natural skin texture, soft warm diffused studio light, ivory backdrop. Exact design described, sharp focus on jewellery. No text, no watermark. Photorealistic commercial fashion photo.
+
+heart-stud.png
+Use case: product-mockup. Square premium ecommerce studio product photograph of exactly one small polished silver solid heart flat-back labret stud. Isolated centered on clean warm ivory white background, generous margins, subtle grounding shadow, polished silver and clear stone details, soft diffused light, crisp macro detail. Three-quarter view showing the design. Product occupies 60 percent of frame. No people, no props, no text, no watermark.
+
+heart-stud-worn.png
+Use case: product-mockup. Square premium ecommerce styling photograph of an adult woman wearing small polished silver solid heart flat-back labret stud in her earlobe. Close-up crop of relevant ear or nose anatomy, hair pulled back, no other jewellery. Show jewellery worn naturally at small realistic scale, natural skin texture, soft warm diffused studio light, ivory backdrop. Exact design described, sharp focus on jewellery. No text, no watermark. Photorealistic commercial fashion photo.
+
+marquise-stud.png
+Use case: product-mockup. Square premium ecommerce studio product photograph of exactly one small polished silver flat-back labret stud with three clear marquise gemstones arranged in a fan. Isolated centered on clean warm ivory white background, generous margins, subtle grounding shadow, polished silver and clear stone details, soft diffused light, crisp macro detail. Three-quarter view showing the design. Product occupies 60 percent of frame. No people, no props, no text, no watermark.
+
+marquise-stud-worn.png
+Use case: product-mockup. Square premium ecommerce styling photograph of an adult woman wearing small polished silver flat-back labret stud with three clear marquise gemstones arranged in a fan in her upper ear cartilage. Close-up crop of relevant ear or nose anatomy, hair pulled back, no other jewellery. Show jewellery worn naturally at small realistic scale, natural skin texture, soft warm diffused studio light, ivory backdrop. Exact design described, sharp focus on jewellery. No text, no watermark. Photorealistic commercial fashion photo.
+
+opal-stud.png
+Use case: product-mockup. Square premium ecommerce studio product photograph of exactly one small polished silver flat-back labret stud with one round milky white iridescent opal-style cabochon. Isolated centered on clean warm ivory white background, generous margins, subtle grounding shadow, polished silver and clear stone details, soft diffused light, crisp macro detail. Three-quarter view showing the design. Product occupies 60 percent of frame. No people, no props, no text, no watermark.
+
+opal-stud-worn.png
+Use case: product-mockup. Square premium ecommerce styling photograph of an adult woman wearing small polished silver flat-back labret stud with one round milky white iridescent opal-style cabochon in her earlobe. Close-up crop of relevant ear or nose anatomy, hair pulled back, no other jewellery. Show jewellery worn naturally at small realistic scale, natural skin texture, soft warm diffused studio light, ivory backdrop. Exact design described, sharp focus on jewellery. No text, no watermark. Photorealistic commercial fashion photo.
+
+triple-gem-stud.png
+Use case: product-mockup. Square premium ecommerce studio product photograph of exactly one small polished silver flat-back labret stud with three tiny clear round gemstones in a curved row. Isolated centered on clean warm ivory white background, generous margins, subtle grounding shadow, polished silver and clear stone details, soft diffused light, crisp macro detail. Three-quarter view showing the design. Product occupies 60 percent of frame. No people, no props, no text, no watermark.
+
+triple-gem-stud-worn.png
+Use case: product-mockup. Square premium ecommerce styling photograph of an adult woman wearing small polished silver flat-back labret stud with three tiny clear round gemstones in a curved row in her upper ear cartilage. Close-up crop of relevant ear or nose anatomy, hair pulled back, no other jewellery. Show jewellery worn naturally at small realistic scale, natural skin texture, soft warm diffused studio light, ivory backdrop. Exact design described, sharp focus on jewellery. No text, no watermark. Photorealistic commercial fashion photo.
+
+beaded-hoop.png
+Use case: product-mockup. Square premium ecommerce studio product photograph of exactly one small polished silver circular hinged hoop with a row of tiny silver beads along its lower outer edge. Isolated centered on clean warm ivory white background, generous margins, subtle grounding shadow, polished silver and clear stone details, soft diffused light, crisp macro detail. Three-quarter view showing the design. Product occupies 60 percent of frame. No people, no props, no text, no watermark.
+
+beaded-hoop-worn.png
+Use case: product-mockup. Square premium ecommerce styling photograph of an adult woman wearing small polished silver circular hinged hoop with a row of tiny silver beads along its lower outer edge in her earlobe. Close-up crop of relevant ear or nose anatomy, hair pulled back, no other jewellery. Show jewellery worn naturally at small realistic scale, natural skin texture, soft warm diffused studio light, ivory backdrop. Exact design described, sharp focus on jewellery. No text, no watermark. Photorealistic commercial fashion photo.
+
+crystal-hoop.png
+Use case: product-mockup. Square premium ecommerce studio product photograph of exactly one small polished silver circular hinged hoop with clear tiny gemstones set along its front outer edge. Isolated centered on clean warm ivory white background, generous margins, subtle grounding shadow, polished silver and clear stone details, soft diffused light, crisp macro detail. Three-quarter view showing the design. Product occupies 60 percent of frame. No people, no props, no text, no watermark.
+
+crystal-hoop-worn.png
+Use case: product-mockup. Square premium ecommerce styling photograph of an adult woman wearing small polished silver circular hinged hoop with clear tiny gemstones set along its front outer edge in her earlobe. Close-up crop of relevant ear or nose anatomy, hair pulled back, no other jewellery. Show jewellery worn naturally at small realistic scale, natural skin texture, soft warm diffused studio light, ivory backdrop. Exact design described, sharp focus on jewellery. No text, no watermark. Photorealistic commercial fashion photo.
+
+ball-nose-stud.png
+Use case: product-mockup. Square premium ecommerce studio product photograph of exactly one tiny polished silver ball-end L-shaped nose stud. Isolated centered on clean warm ivory white background, generous margins, subtle grounding shadow, polished silver and clear stone details, soft diffused light, crisp macro detail. Three-quarter view showing the design. Product occupies 60 percent of frame. No people, no props, no text, no watermark.
+
+ball-nose-stud-worn.png
+Use case: product-mockup. Square premium ecommerce styling photograph of an adult woman wearing tiny polished silver ball-end L-shaped nose stud in her nostril. Close-up crop of relevant ear or nose anatomy, hair pulled back, no other jewellery. Show jewellery worn naturally at small realistic scale, natural skin texture, soft warm diffused studio light, ivory backdrop. Exact design described, sharp focus on jewellery. No text, no watermark. Photorealistic commercial fashion photo.
+
+butterfly-navel.png
+Use case: product-mockup. Square premium ecommerce studio product photograph of exactly one polished silver curved navel bar with a small clear round gemstone top and a butterfly-shaped bottom with clear gem wings. Isolated centered on clean warm ivory white background, generous margins, subtle grounding shadow, polished silver and clear stone details, soft diffused light, crisp macro detail. Three-quarter view showing the design. Product occupies 60 percent of frame. No people, no props, no text, no watermark.
+
+butterfly-navel-worn.png
+Use case: product-mockup. Square premium ecommerce styling photograph of an adult woman wearing polished silver curved navel bar with a small clear round gemstone top and a butterfly-shaped bottom with clear gem wings in her navel. Tasteful nonsexual close-up of adult midriff only, ivory shirt hem and jeans waistline visible. Show jewellery worn naturally at small realistic scale, natural skin texture, soft warm diffused studio light, ivory backdrop. Exact design described, sharp focus on jewellery. No text, no watermark. Photorealistic commercial fashion photo.

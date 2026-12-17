@@ -1,0 +1,21 @@
+Built-in image_gen tool. AI-generated concept product previews.
+flower-stud.png
+Use case: product-mockup. Asset: square ecommerce catalogue product image for Shen Tattoo Studio. Subject: one polished silver flower-end flat-back labret piercing stud, three-quarter diagonal view. Photorealistic luxury studio product photography, isolated centered on a clean warm white background, subtle soft grounding shadow, generous margins, product occupies 60 percent of frame. Crisp metal and gem details, soft diffused lighting. Exactly one product, no props, no people, no watermark, no extra text. Concept image, not an actual inventory photograph.
+
+gem-stud.png
+Use case: product-mockup. Asset: square ecommerce catalogue product image for Shen Tattoo Studio. Subject: one polished silver flat-back labret piercing stud with a small clear round gemstone end, diagonal view. Photorealistic luxury studio product photography, isolated centered on a clean warm white background, subtle soft grounding shadow, generous margins, product occupies 60 percent of frame. Crisp metal and gem details, soft diffused lighting. Exactly one product, no props, no people, no watermark, no extra text. Concept image, not an actual inventory photograph.
+
+nose-ring.png
+Use case: product-mockup. Asset: square ecommerce catalogue product image for Shen Tattoo Studio. Subject: one polished silver seamless circular nose hoop. Photorealistic luxury studio product photography, isolated centered on a clean warm white background, subtle soft grounding shadow, generous margins, product occupies 60 percent of frame. Crisp metal and gem details, soft diffused lighting. Exactly one product, no props, no people, no watermark, no extra text. Concept image, not an actual inventory photograph.
+
+horseshoe.png
+Use case: product-mockup. Asset: square ecommerce catalogue product image for Shen Tattoo Studio. Subject: one polished silver horseshoe circular barbell, two round ball ends. Photorealistic luxury studio product photography, isolated centered on a clean warm white background, subtle soft grounding shadow, generous margins, product occupies 60 percent of frame. Crisp metal and gem details, soft diffused lighting. Exactly one product, no props, no people, no watermark, no extra text. Concept image, not an actual inventory photograph.
+
+navel-bar.png
+Use case: product-mockup. Asset: square ecommerce catalogue product image for Shen Tattoo Studio. Subject: one polished silver curved navel piercing bar with two clear faceted gemstones, smaller top stone and larger bottom stone. Photorealistic luxury studio product photography, isolated centered on a clean warm white background, subtle soft grounding shadow, generous margins, product occupies 60 percent of frame. Crisp metal and gem details, soft diffused lighting. Exactly one product, no props, no people, no watermark, no extra text. Concept image, not an actual inventory photograph.
+
+piercing-care.png
+Use case: product-mockup. Asset: square ecommerce catalogue product image for Shen Tattoo Studio. Subject: one minimal ivory piercing aftercare spray bottle with a black pump and simple label reading SHEN and AFTERCARE; no medical claims. Photorealistic luxury studio product photography, isolated centered on a clean warm white background, subtle soft grounding shadow, generous margins, product occupies 60 percent of frame. Crisp metal and gem details, soft diffused lighting. Exactly one product, no props, no people, no watermark, no extra text. Concept image, not an actual inventory photograph.
+
+tattoo-care.png
+Use case: product-mockup. Asset: square ecommerce catalogue product image for Shen Tattoo Studio. Subject: one minimal ivory tattoo aftercare jar with a black screw lid and simple label reading SHEN and AFTERCARE; no medical claims. Photorealistic luxury studio product photography, isolated centered on a clean warm white background, subtle soft grounding shadow, generous margins, product occupies 60 percent of frame. Crisp metal and gem details, soft diffused lighting. Exactly one product, no props, no people, no watermark, no extra text. Concept image, not an actual inventory photograph.

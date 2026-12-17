@@ -1,0 +1,84 @@
+/* WhatsAppButton styles. */
+.whatsapp-float {
+  position: fixed;
+  right: 28px;
+  bottom: 28px;
+  bottom: max(28px,env(safe-area-inset-bottom));
+  z-index: 25;
+  width: 56px;
+  height: 56px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #25d366;
+  color: #fff;
+  border: 1px solid #ffffff60;
+  box-shadow: 0 5px 24px #0005;
+  transition: transform .25s,background .25s,box-shadow .25s;
+}
+
+.whatsapp-float svg {
+  width: 29px;
+  height: 29px;
+}
+
+.whatsapp-float:hover {
+  background: #1cba58;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 28px #0006;
+}
+
+.whatsapp-tooltip {
+  position: absolute;
+  right: calc(100% + 12px);
+  white-space: nowrap;
+  background: #161713;
+  color: #efede6;
+  border: 1px solid #c8a66b66;
+  padding: 10px 14px;
+  font-size: 11px;
+  letter-spacing: .3px;
+  opacity: 0;
+  transform: translateX(5px);
+  pointer-events: none;
+  transition: opacity .2s,transform .2s;
+}
+
+.whatsapp-float:hover .whatsapp-tooltip,
+.whatsapp-float:focus-visible .whatsapp-tooltip {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+body:has(.nav.open) .whatsapp-float {
+  visibility: hidden;
+}
+
+@media (max-width:760px) {
+  .whatsapp-float {
+    right: 18px;
+    bottom: max(18px,env(safe-area-inset-bottom));
+    width: 50px;
+    height: 50px;
+  }
+
+}
+
+@media (max-width:760px) {
+  .whatsapp-float svg {
+    width: 26px;
+    height: 26px;
+  }
+
+}
+
+
+/* Soft contact pulse, without moving the clickable target. */
+.whatsapp-float{isolation:isolate}
+.whatsapp-float:before{content:'';position:absolute;inset:-1px;border:1px solid #25d36680;border-radius:50%;pointer-events:none;z-index:-1;animation:whatsapp-ring 3.5s ease-out infinite}
+.whatsapp-float svg{animation:whatsapp-greeting 7s ease-in-out infinite;transform-origin:center}
+.whatsapp-float:hover:before,.whatsapp-float:focus-visible:before{animation-play-state:paused}
+.whatsapp-float:hover svg,.whatsapp-float:focus-visible svg{animation-play-state:paused}
+@keyframes whatsapp-ring{0%{transform:scale(1);opacity:.6}65%,100%{transform:scale(1.45);opacity:0}}
+@keyframes whatsapp-greeting{0%,80%,100%{transform:rotate(0)}85%{transform:rotate(-8deg)}90%{transform:rotate(7deg)}95%{transform:rotate(-3deg)}}
+@media(prefers-reduced-motion:reduce){.whatsapp-float:before,.whatsapp-float svg{animation:none}.whatsapp-float:before{display:none}}

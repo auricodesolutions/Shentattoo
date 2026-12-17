@@ -1,0 +1,156 @@
+/* ReviewsPage styles. */
+.all-reviews-page {
+  min-height: 100svh;
+  background: var(--ivory);
+  color: #24251f;
+  padding: 35px 7% 70px;
+  font-family: 'DM Sans',sans-serif;
+}
+
+.all-reviews-heading {
+  text-align: center;
+  max-width: 750px;
+  margin: 55px auto 40px;
+}
+
+.all-reviews-heading .eyebrow {
+  justify-content: center;
+}
+
+.all-reviews-heading h1 {
+  font: 400 clamp(42px,5vw,68px)/1.06 'Cormorant Garamond',Georgia,serif;
+  letter-spacing: -1.5px;
+  margin-bottom: 20px;
+}
+
+.all-reviews-heading>p:last-child {
+  font-size: 12px;
+  color: #73746a;
+  line-height: 1.8;
+}
+
+.all-reviews-list {
+  max-width: 900px;
+  margin: 0 auto 35px;
+  display: grid;
+  gap: 22px;
+}
+
+.full-review {
+  padding: 30px;
+  background: #fff;
+  border: 1px solid var(--gold);
+  border-radius: 12px;
+  animation: enter .7s both;
+}
+
+.full-review:nth-child(2) {
+  animation-delay: .1s;
+}
+
+.full-review:nth-child(3) {
+  animation-delay: .2s;
+}
+
+.full-review header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.full-review h2 {
+  font: 500 17px 'DM Sans',sans-serif;
+  margin: 0 0 5px;
+}
+
+.full-review time {
+  font-size: 10px;
+  color: #8a8b7f;
+}
+
+.full-review .client-review-stars {
+  margin-left: auto;
+  font-size: 15px;
+}
+
+.full-review blockquote {
+  font-size: 13px;
+  line-height: 1.95;
+  color: #62665a;
+  margin: 22px 0 0;
+}
+
+.all-reviews-page>.text-link:last-child {
+  display: flex;
+  width: max-content;
+  margin: auto;
+}
+
+@media (max-width:760px) {
+  .all-reviews-page {
+    padding: 25px 5% 45px;
+  }
+
+}
+
+@media (max-width:760px) {
+  .all-reviews-heading {
+    margin-top: 35px;
+  }
+
+}
+
+@media (max-width:760px) {
+  .full-review {
+    padding: 22px;
+  }
+
+}
+
+@media (max-width:760px) {
+  .full-review header {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+}
+
+@media (max-width:760px) {
+  .full-review h2 {
+    font-size: 14px;
+  }
+
+}
+
+@media (max-width:760px) {
+  .full-review .client-review-stars {
+    font-size: 12px;
+  }
+
+}
+
+@media (max-width:760px) {
+  .full-review blockquote {
+    font-size: 12px;
+  }
+
+}
+
+.all-reviews-page {
+  padding-top: 115px;
+}
+
+@media (max-width:760px) {
+  .all-reviews-page {
+    padding-top: 95px;
+  }
+
+}
+
+
+/* Custom tattoo flash artwork, kept quiet beneath readable review cards. */
+.all-reviews-page{position:relative;isolation:isolate;background-color:#efede6;background-image:linear-gradient(#efede645,#efede670),url('/assets/reviews-background.png.webp');background-size:100% auto;background-position:center top;background-repeat:repeat-y}
+.all-reviews-heading{position:relative}.all-reviews-heading h1{text-shadow:0 2px 14px #efede6}
+.full-review{background:#fffffff5;box-shadow:0 8px 25px #292c2408}
+.write-review{background:#efede6eb;padding:35px;border:1px solid #c8a66b55;border-radius:8px}
+@media(max-width:760px){.all-reviews-page{background-size:auto 100svh;background-position:center top}.write-review{padding:25px 18px}}

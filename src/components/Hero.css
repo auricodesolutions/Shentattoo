@@ -1,0 +1,860 @@
+/* Hero styles. */
+.hero {
+  min-height: 850px;
+  height: 100svh;
+  max-height: 1200px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-image {
+  position: absolute;
+  inset: 0 0 0 33%;
+  background: #333;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 35%;
+  filter: grayscale(1);
+  animation: hero-zoom 1.8s ease-out both;
+}
+
+.hero-shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg,#10110f 5%,#10110ff5 23%,#10110f75 57%,#10110f08 85%),linear-gradient(0deg,#10110fdd,transparent 35%);
+}
+
+.hero-copy {
+  position: relative;
+  padding: 200px 8% 130px;
+  max-width: 1000px;
+  animation: enter 1s .15s both;
+}
+
+.hero-description {
+  font-size: 13px;
+  line-height: 1.9;
+  color: #bdbdb4;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  margin-top: 35px;
+}
+
+.hero-bottom {
+  position: absolute;
+  bottom: 32px;
+  left: 5%;
+  right: 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 8px;
+  letter-spacing: 1.8px;
+  color: #c7c5bb;
+}
+
+.hero-bottom a {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+
+.hero-bottom a span {
+  font-size: 20px;
+}
+
+.hero-count {
+  font-size: 18px;
+  letter-spacing: 0;
+}
+
+.hero-count i {
+  font-size: 11px;
+  color: #999;
+  font-style: normal;
+}
+
+.hero-side {
+  position: absolute;
+  right: 25px;
+  top: 48%;
+  writing-mode: vertical-rl;
+  letter-spacing: 3px;
+  font-size: 8px;
+}
+
+.ticker {
+  overflow: hidden;
+  border-top: 1px solid #c8a66b44;
+  border-bottom: 1px solid #c8a66b44;
+  padding: 25px 0;
+  background: #151611;
+}
+
+.ticker>div {
+  display: flex;
+  width: max-content;
+  animation: ticker 45s linear infinite;
+}
+
+.ticker span {
+  white-space: nowrap;
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #d5c6a7;
+}
+
+.ticker b {
+  color: var(--gold);
+  padding: 0 45px;
+  font-size: 20px;
+  font-weight: 400;
+}
+
+@keyframes ticker {
+  to {
+    transform: translateX(-50%);
+  }
+
+}
+
+@keyframes hero-zoom {
+  from {
+    transform: scale(1.06);
+  }
+
+  to {
+    transform: scale(1);
+  }
+
+}
+
+@media (max-width:1050px) {
+  .hero-copy {
+    padding-left: 6%;
+  }
+
+}
+
+@media (max-width:1050px) {
+  .hero {
+    min-height: 800px;
+  }
+
+}
+
+@media (max-width:760px) {
+  .hero {
+    min-height: 760px;
+    max-height: 1000px;
+  }
+
+}
+
+@media (max-width:760px) {
+  .hero-image {
+    left: 0;
+  }
+
+}
+
+@media (max-width:760px) {
+  .hero-image img {
+    object-position: 65% center;
+  }
+
+}
+
+@media (max-width:760px) {
+  .hero-shade {
+    background: linear-gradient(90deg,#10110fe8,#10110f65),linear-gradient(0deg,#10110f,transparent 60%);
+  }
+
+}
+
+@media (max-width:760px) {
+  .hero-copy {
+    padding: 180px 7% 130px;
+  }
+
+}
+
+@media (max-width:760px) {
+  .hero-copy .eyebrow {
+    font-size: 8px;
+    letter-spacing: 1.6px;
+  }
+
+}
+
+@media (max-width:760px) {
+  .hero-actions {
+    gap: 22px;
+    flex-wrap: wrap;
+    margin-top: 27px;
+  }
+
+}
+
+@media (max-width:760px) {
+  .hero-description {
+    font-size: 12px;
+  }
+
+}
+
+@media (max-width:760px) {
+  .hero-side {
+    display: none;
+  }
+
+}
+
+@media (max-width:760px) {
+  .hero-bottom>span:first-child {
+    display: none;
+  }
+
+}
+
+@media (max-width:760px) {
+  .hero-bottom {
+    left: 7%;
+    right: 7%;
+  }
+
+}
+
+@media (max-width:760px) {
+  .ticker {
+    padding: 18px 0;
+  }
+
+}
+
+@media (max-width:760px) {
+  .ticker span {
+    font-size: 9px;
+  }
+
+}
+
+@media (max-width:760px) {
+  .ticker b {
+    padding: 0 25px;
+  }
+
+}
+
+.portfolio-hero {
+  position: relative;
+  isolation: isolate;
+  min-height: 780px;
+  height: 100svh;
+  max-height: 1150px;
+  background: #080908;
+  overflow: hidden;
+  border-bottom: 1px solid #c8a66b40;
+}
+
+.portfolio-hero:before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 49% 56%,#66645435,transparent 57%),linear-gradient(125deg,#ffffff08,transparent 35%,#000 80%);
+  z-index: -1;
+}
+
+.portfolio-grain {
+  position: absolute;
+  inset: 16px;
+  border: 1px solid #ffffff0a;
+  pointer-events: none;
+  z-index: 7;
+}
+
+.portfolio-social {
+  position: absolute;
+  top: 175px;
+  left: 5%;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: .7px;
+  z-index: 5;
+}
+
+.portfolio-social a:hover {
+  color: var(--gold);
+}
+
+.portfolio-social>span {
+  color: #777b70;
+  font-size: 8px;
+  letter-spacing: 2px;
+  margin-top: 15px;
+}
+
+.portfolio-manifesto {
+  position: absolute;
+  right: 5%;
+  top: 172px;
+  font-size: 10px;
+  line-height: 1.7;
+  letter-spacing: .6px;
+  z-index: 5;
+}
+
+.portfolio-manifesto>span {
+  color: var(--gold);
+}
+
+.portfolio-title {
+  position: absolute;
+  left: 0;
+  top: 32%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: .19em;
+  white-space: nowrap;
+  font-family: 'DM Sans',sans-serif;
+  font-size: clamp(100px,15.6vw,255px);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -.085em;
+  color: var(--ivory);
+  margin: 0;
+  z-index: 1;
+  animation: enter 1.2s both;
+}
+
+.portfolio-title>span {
+  color: var(--gold);
+}
+
+.portfolio-portrait {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 52%;
+  max-width: 780px;
+  height: 86%;
+  bottom: -12%;
+  z-index: 2;
+  pointer-events: none;
+  mask-image: linear-gradient(0deg,transparent 1%,#000 25%,#000 88%,transparent 100%);
+  -webkit-mask-image: linear-gradient(0deg,transparent 1%,#000 25%,#000 88%,transparent 100%);
+}
+
+.portfolio-portrait img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: 50% 35%;
+  filter: grayscale(1) contrast(1.15) brightness(.78);
+  mask-image: linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent);
+  -webkit-mask-image: linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent);
+  animation: hero-zoom 1.8s both;
+}
+
+.portfolio-nameplate {
+  position: absolute;
+  left: 50%;
+  bottom: 12%;
+  transform: translateX(-50%);
+  z-index: 4;
+  text-align: center;
+  white-space: nowrap;
+  text-shadow: 0 2px 18px #000;
+}
+
+.portfolio-nameplate>span {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 5px;
+  margin-bottom: 8px;
+}
+
+.portfolio-nameplate em {
+  font: italic 44px 'Cormorant Garamond',Georgia,serif;
+  color: #e3c48e;
+}
+
+.portfolio-location {
+  position: absolute;
+  left: 5%;
+  bottom: 75px;
+  z-index: 5;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.portfolio-location small {
+  display: block;
+  font-size: 7px;
+  letter-spacing: 1.8px;
+  color: #8f9287;
+  margin-top: 11px;
+}
+
+.portfolio-work {
+  position: absolute;
+  right: 5%;
+  bottom: 75px;
+  width: 165px;
+  z-index: 5;
+}
+
+.portfolio-work>span {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 9px;
+  letter-spacing: .6px;
+  padding-bottom: 10px;
+}
+
+.portfolio-work>div {
+  overflow: hidden;
+  position: relative;
+  height: 115px;
+  border: 1px solid #ffffff25;
+}
+
+.portfolio-work img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(1);
+  transition: transform .6s,filter .6s;
+}
+
+.portfolio-work:hover img {
+  transform: scale(1.08);
+  filter: grayscale(0);
+}
+
+.portfolio-work-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  font-size: 6px;
+  letter-spacing: 1.4px;
+  background: #0009;
+  padding: 7px 8px;
+  color: #e6d8be;
+}
+
+.portfolio-scroll {
+  position: absolute;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 5;
+  font-size: 7px;
+  letter-spacing: 2px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  color: #a6a99d;
+}
+
+.portfolio-scroll span {
+  font-size: 17px;
+  color: var(--gold);
+}
+
+@media (min-width:1600px) {
+  .portfolio-title {
+    top: 30%;
+  }
+
+}
+
+@media (min-width:1600px) {
+  .portfolio-portrait {
+    width: 48%;
+  }
+
+}
+
+@media (max-width:760px) {
+  .portfolio-hero {
+    min-height: 780px;
+    max-height: 1000px;
+  }
+
+}
+
+@media (max-width:760px) {
+  .portfolio-social {
+    left: 7%;
+    top: 130px;
+    font-size: 8px;
+  }
+
+}
+
+@media (max-width:760px) {
+  .portfolio-social>span {
+    font-size: 6px;
+    margin-top: 8px;
+  }
+
+}
+
+@media (max-width:760px) {
+  .portfolio-manifesto {
+    right: 7%;
+    top: 128px;
+    font-size: 7px;
+    letter-spacing: 0;
+    line-height: 1.8;
+  }
+
+}
+
+@media (max-width:760px) {
+  .portfolio-title {
+    top: 33%;
+    font-size: 15.6vw;
+    letter-spacing: -.075em;
+    gap: .13em;
+  }
+
+}
+
+@media (max-width:760px) {
+  .portfolio-portrait {
+    width: 96%;
+    height: 66%;
+    bottom: 3%;
+    max-width: 600px;
+  }
+
+}
+
+@media (max-width:760px) {
+  .portfolio-portrait img {
+    object-position: 50% 32%;
+  }
+
+}
+
+@media (max-width:760px) {
+  .portfolio-nameplate {
+    bottom: 20%;
+  }
+
+}
+
+@media (max-width:760px) {
+  .portfolio-nameplate em {
+    font-size: 36px;
+  }
+
+}
+
+@media (max-width:760px) {
+  .portfolio-nameplate>span {
+    font-size: 8px;
+    letter-spacing: 4px;
+  }
+
+}
+
+@media (max-width:760px) {
+  .portfolio-location {
+    left: 7%;
+    bottom: 75px;
+    font-size: 8px;
+    max-width: 170px;
+    line-height: 1.6;
+  }
+
+}
+
+@media (max-width:760px) {
+  .portfolio-location small {
+    font-size: 6px;
+    letter-spacing: 1px;
+    max-width: 120px;
+  }
+
+}
+
+@media (max-width:760px) {
+  .portfolio-work {
+    right: 7%;
+    bottom: 70px;
+    width: 115px;
+  }
+
+}
+
+@media (max-width:760px) {
+  .portfolio-work>span {
+    font-size: 7px;
+  }
+
+}
+
+@media (max-width:760px) {
+  .portfolio-work>div {
+    height: 80px;
+  }
+
+}
+
+@media (max-width:760px) {
+  .portfolio-work-caption {
+    font-size: 5px;
+    letter-spacing: .6px;
+  }
+
+}
+
+@media (max-width:760px) {
+  .portfolio-grain {
+    inset: 8px;
+  }
+
+}
+
+@media (max-width:760px) {
+  .portfolio-scroll {
+    font-size: 6px;
+    letter-spacing: 1.4px;
+    bottom: 23px;
+  }
+
+}
+
+.portfolio-portrait {
+  width: 48%;
+  max-width: 720px;
+  height: 81%;
+  bottom: -4%;
+  mask-image: linear-gradient(0deg,transparent,#000 17%);
+  -webkit-mask-image: linear-gradient(0deg,transparent,#000 17%);
+}
+
+.portfolio-portrait img {
+  object-fit: contain;
+  object-position: center bottom;
+  filter: grayscale(1) contrast(1.05);
+  mask-image: none;
+  -webkit-mask-image: none;
+}
+
+@media (max-width:760px) {
+  .portfolio-portrait {
+    width: 94%;
+    height: 65%;
+    bottom: 5%;
+    max-width: 540px;
+  }
+
+}
+
+@media (max-width:760px) {
+  .portfolio-portrait img {
+    object-position: center bottom;
+  }
+
+}
+
+.portfolio-nameplate {
+  left: 5%;
+  bottom: 75px;
+  transform: none;
+  text-align: left;
+}
+
+@media (max-width:760px) {
+  .portfolio-nameplate {
+    left: 7%;
+    bottom: 75px;
+  }
+
+}
+
+@media (max-width:760px) {
+  .portfolio-nameplate>span {
+    font-size: 7px;
+    letter-spacing: 3px;
+  }
+
+}
+
+@media (max-width:760px) {
+  .portfolio-nameplate em {
+    font-size: 30px;
+  }
+
+}
+
+.portfolio-title-echo {
+  position: absolute;
+  left: 0;
+  top: 32%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: .19em;
+  white-space: nowrap;
+  font-family: 'DM Sans',sans-serif;
+  font-size: clamp(100px,15.6vw,255px);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -.085em;
+  color: transparent;
+  -webkit-text-stroke: 1px #c8a66b55;
+  pointer-events: none;
+  z-index: 0;
+  animation: title-echo 12s ease-in-out infinite;
+  will-change: transform;
+}
+
+.portfolio-title-echo>span {
+  color: transparent;
+  -webkit-text-stroke-color: #c8a66b66;
+}
+
+.portfolio-title {
+  animation: enter 1.2s both,title-drift 12s 1.2s ease-in-out infinite;
+  will-change: transform;
+}
+
+@keyframes title-drift {
+  0%,100% {
+    transform: translate3d(0,0,0);
+  }
+
+  50% {
+    transform: translate3d(-10px,-3px,0);
+  }
+
+}
+
+@keyframes title-echo {
+  0%,100% {
+    transform: translate3d(10px,12px,0);
+    opacity: .35;
+  }
+
+  50% {
+    transform: translate3d(22px,20px,0);
+    opacity: .7;
+  }
+
+}
+
+@media (min-width:1600px) {
+  .portfolio-title-echo {
+    top: 30%;
+  }
+
+}
+
+@media (max-width:760px) {
+  .portfolio-title-echo {
+    top: 33%;
+    font-size: 15.6vw;
+    letter-spacing: -.075em;
+    gap: .13em;
+  }
+
+}
+
+@media (max-width:760px) {
+  @keyframes title-echo {
+    0%,100% {
+      transform: translate3d(5px,7px,0);
+      opacity: .3;
+    }
+
+    50% {
+      transform: translate3d(10px,11px,0);
+      opacity: .6;
+    }
+
+  }
+
+}
+
+@media (prefers-reduced-motion:reduce) {
+  .portfolio-title,
+.portfolio-title-echo {
+    animation: none !important;
+    will-change: auto;
+  }
+
+}
+
+@media (prefers-reduced-motion:reduce) {
+  .portfolio-title-echo {
+    transform: translate(7px,9px);
+    opacity: .35;
+  }
+
+}
+
+main>section:not(.portfolio-hero) {
+  font-family: 'DM Sans',sans-serif;
+}
+
+main>section:not(.portfolio-hero) h2 {
+  font-family: 'Cormorant Garamond',Georgia,serif;
+  font-weight: 400;
+  letter-spacing: -1.5px;
+}
+
+main>section:not(.portfolio-hero) h2 em {
+  font-family: 'Cormorant Garamond',Georgia,serif;
+  font-style: italic;
+  font-weight: 400;
+  color: var(--gold);
+}
+
+main>section:not(.portfolio-hero) h3 {
+  font-family: 'Cormorant Garamond',Georgia,serif;
+  font-weight: 500;
+}
+
+main>section:not(.portfolio-hero) .eyebrow {
+  font-family: 'DM Sans',sans-serif;
+  font-weight: 600;
+  letter-spacing: 2.4px;
+}
+
+main>section:not(.portfolio-hero) p,
+main>section:not(.portfolio-hero) summary,
+main>section:not(.portfolio-hero) button,
+main>section:not(.portfolio-hero) a,
+main>section:not(.portfolio-hero) small,
+main>section:not(.portfolio-hero) figcaption {
+  font-family: 'DM Sans',sans-serif;
+}
+
+main>section:not(.portfolio-hero) .showcase-piece-caption {
+  font-family: 'DM Sans',sans-serif;
+}
+
+
+.portfolio-work .hero-preview-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .65s ease,transform .8s ease;pointer-events:none}
+.portfolio-work .hero-preview-image.active{opacity:1}
+.portfolio-work-caption{z-index:1}
+@media(prefers-reduced-motion:reduce){.portfolio-work .hero-preview-image{transition:none}}

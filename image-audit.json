@@ -1,0 +1,2977 @@
+[
+    {
+        "path": "assets/portrait-tattooed-man.jpg",
+        "bytes": 9911530,
+        "width": 3383,
+        "height": 5074,
+        "format": "jpg"
+    },
+    {
+        "path": "dist/assets/portrait-tattooed-man.jpg",
+        "bytes": 9911530,
+        "width": 3383,
+        "height": 5074,
+        "format": "jpg"
+    },
+    {
+        "path": "assets/products/butterfly-navel-worn.png",
+        "bytes": 3009427,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "dist/assets/products/butterfly-navel-worn.png",
+        "bytes": 3009427,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "assets/products/navel-bar-worn.png",
+        "bytes": 2956934,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "dist/assets/products/navel-bar-worn.png",
+        "bytes": 2956934,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "assets/products/nose-ring-worn.png",
+        "bytes": 2615988,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "dist/assets/products/nose-ring-worn.png",
+        "bytes": 2615988,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "assets/products/flower-stud-worn.png",
+        "bytes": 2531035,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "dist/assets/products/flower-stud-worn.png",
+        "bytes": 2531035,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "assets/reviews-background.png",
+        "bytes": 2521894,
+        "width": 1536,
+        "height": 1024,
+        "format": "png"
+    },
+    {
+        "path": "dist/assets/reviews-background-CFDRdRXH.png",
+        "bytes": 2521894,
+        "width": 1536,
+        "height": 1024,
+        "format": "png"
+    },
+    {
+        "path": "dist/assets/reviews-background.png",
+        "bytes": 2521894,
+        "width": 1536,
+        "height": 1024,
+        "format": "png"
+    },
+    {
+        "path": "assets/products/gem-stud-worn.png",
+        "bytes": 2404204,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "dist/assets/products/gem-stud-worn.png",
+        "bytes": 2404204,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "assets/products/ball-nose-stud-worn.png",
+        "bytes": 2390614,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "dist/assets/products/ball-nose-stud-worn.png",
+        "bytes": 2390614,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "assets/products/marquise-stud-worn.png",
+        "bytes": 2390373,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "dist/assets/products/marquise-stud-worn.png",
+        "bytes": 2390373,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "assets/products/heart-stud-worn.png",
+        "bytes": 2323175,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "dist/assets/products/heart-stud-worn.png",
+        "bytes": 2323175,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "assets/products/crystal-hoop-worn.png",
+        "bytes": 2314861,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "dist/assets/products/crystal-hoop-worn.png",
+        "bytes": 2314861,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "assets/products/moon-stud-worn.png",
+        "bytes": 2282896,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "dist/assets/products/moon-stud-worn.png",
+        "bytes": 2282896,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "assets/products/star-stud-worn.png",
+        "bytes": 2256083,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "dist/assets/products/star-stud-worn.png",
+        "bytes": 2256083,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "assets/products/opal-stud-worn.png",
+        "bytes": 2254172,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "dist/assets/products/opal-stud-worn.png",
+        "bytes": 2254172,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "assets/products/triple-gem-stud-worn.png",
+        "bytes": 2224603,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "dist/assets/products/triple-gem-stud-worn.png",
+        "bytes": 2224603,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "assets/hero-tattoo-cutout.png",
+        "bytes": 2220495,
+        "width": 1086,
+        "height": 1448,
+        "format": "png"
+    },
+    {
+        "path": "dist/assets/hero-tattoo-cutout.png",
+        "bytes": 2220495,
+        "width": 1086,
+        "height": 1448,
+        "format": "png"
+    },
+    {
+        "path": "assets/products/beaded-hoop-worn.png",
+        "bytes": 2191504,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "dist/assets/products/beaded-hoop-worn.png",
+        "bytes": 2191504,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "assets/products/horseshoe-worn.png",
+        "bytes": 2127570,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "dist/assets/products/horseshoe-worn.png",
+        "bytes": 2127570,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "assets/piercing-hero-reference.png",
+        "bytes": 2063364,
+        "width": 2172,
+        "height": 724,
+        "format": "png"
+    },
+    {
+        "path": "dist/assets/piercing-hero-reference.png",
+        "bytes": 2063364,
+        "width": 2172,
+        "height": 724,
+        "format": "png"
+    },
+    {
+        "path": "assets/ideas/hero.png",
+        "bytes": 1801728,
+        "width": 5400,
+        "height": 3745,
+        "format": "png"
+    },
+    {
+        "path": "dist/assets/ideas/hero.png",
+        "bytes": 1801728,
+        "width": 5400,
+        "height": 3745,
+        "format": "png"
+    },
+    {
+        "path": "assets/products/butterfly-navel.png",
+        "bytes": 1753224,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "dist/assets/products/butterfly-navel.png",
+        "bytes": 1753224,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "assets/products/marquise-stud.png",
+        "bytes": 1435406,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "dist/assets/products/marquise-stud.png",
+        "bytes": 1435406,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "assets/products/moon-stud.png",
+        "bytes": 1389618,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "dist/assets/products/moon-stud.png",
+        "bytes": 1389618,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "assets/products/flower-stud.png",
+        "bytes": 1319282,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "dist/assets/products/flower-stud.png",
+        "bytes": 1319282,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "assets/products/crystal-hoop.png",
+        "bytes": 1311795,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "dist/assets/products/crystal-hoop.png",
+        "bytes": 1311795,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "assets/products/heart-stud.png",
+        "bytes": 1296614,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "dist/assets/products/heart-stud.png",
+        "bytes": 1296614,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "assets/products/opal-stud.png",
+        "bytes": 1281062,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "dist/assets/products/opal-stud.png",
+        "bytes": 1281062,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "assets/products/navel-bar.png",
+        "bytes": 1263885,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "dist/assets/products/navel-bar.png",
+        "bytes": 1263885,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "assets/products/nose-ring.png",
+        "bytes": 1263786,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "dist/assets/products/nose-ring.png",
+        "bytes": 1263786,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "assets/products/triple-gem-stud.png",
+        "bytes": 1201530,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "dist/assets/products/triple-gem-stud.png",
+        "bytes": 1201530,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "assets/bgRemove_logo.png",
+        "bytes": 1188302,
+        "width": 1500,
+        "height": 1500,
+        "format": "png"
+    },
+    {
+        "path": "assets/logo-removebg-preview.png",
+        "bytes": 1188302,
+        "width": 1500,
+        "height": 1500,
+        "format": "png"
+    },
+    {
+        "path": "dist/assets/bgRemove_logo.png",
+        "bytes": 1188302,
+        "width": 1500,
+        "height": 1500,
+        "format": "png"
+    },
+    {
+        "path": "dist/assets/logo-removebg-preview.png",
+        "bytes": 1188302,
+        "width": 1500,
+        "height": 1500,
+        "format": "png"
+    },
+    {
+        "path": "assets/products/tattoo-care.png",
+        "bytes": 1063017,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "dist/assets/products/tattoo-care.png",
+        "bytes": 1063017,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "assets/products/beaded-hoop.png",
+        "bytes": 956089,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "dist/assets/products/beaded-hoop.png",
+        "bytes": 956089,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "assets/products/star-stud.png",
+        "bytes": 938425,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "dist/assets/products/star-stud.png",
+        "bytes": 938425,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "assets/products/horseshoe.png",
+        "bytes": 933860,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "dist/assets/products/horseshoe.png",
+        "bytes": 933860,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "assets/products/gem-stud.png",
+        "bytes": 912389,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "dist/assets/products/gem-stud.png",
+        "bytes": 912389,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "assets/products/piercing-care.png",
+        "bytes": 894034,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "dist/assets/products/piercing-care.png",
+        "bytes": 894034,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "assets/products/ball-nose-stud.png",
+        "bytes": 873249,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "dist/assets/products/ball-nose-stud.png",
+        "bytes": 873249,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+    },
+    {
+        "path": "assets/gallery/img14.jpeg",
+        "bytes": 702005,
+        "width": 1666,
+        "height": 2048,
+        "format": "jpeg"
+    },
+    {
+        "path": "dist/assets/gallery/img14.jpeg",
+        "bytes": 702005,
+        "width": 1666,
+        "height": 2048,
+        "format": "jpeg"
+    },
+    {
+        "path": "assets/gallery/handTatto.jpg",
+        "bytes": 688305,
+        "width": 1843,
+        "height": 1447,
+        "format": "jpg"
+    },
+    {
+        "path": "uploads/gallery/9be6b1c909214cc26849594ae3002a05.jpg",
+        "bytes": 688305,
+        "width": 1843,
+        "height": 1447,
+        "format": "jpg"
+    },
+    {
+        "path": "dist/assets/gallery/handTatto.jpg",
+        "bytes": 688305,
+        "width": 1843,
+        "height": 1447,
+        "format": "jpg"
+    },
+    {
+        "path": "dist/uploads/gallery/9be6b1c909214cc26849594ae3002a05.jpg",
+        "bytes": 688305,
+        "width": 1843,
+        "height": 1447,
+        "format": "jpg"
+    },
+    {
+        "path": "assets/gallery/img17.jpg",
+        "bytes": 498779,
+        "width": 1536,
+        "height": 2048,
+        "format": "jpg"
+    },
+    {
+        "path": "dist/assets/gallery/img17.jpg",
+        "bytes": 498779,
+        "width": 1536,
+        "height": 2048,
+        "format": "jpg"
+    },
+    {
+        "path": "assets/gallery/img5.jpeg",
+        "bytes": 490509,
+        "width": 1250,
+        "height": 1810,
+        "format": "jpeg"
+    },
+    {
+        "path": "dist/assets/gallery/img5.jpeg",
+        "bytes": 490509,
+        "width": 1250,
+        "height": 1810,
+        "format": "jpeg"
+    },
+    {
+        "path": "assets/gallery/img2.jpeg",
+        "bytes": 443283,
+        "width": 2048,
+        "height": 2048,
+        "format": "jpeg"
+    },
+    {
+        "path": "dist/assets/gallery/img2.jpeg",
+        "bytes": 443283,
+        "width": 2048,
+        "height": 2048,
+        "format": "jpeg"
+    },
+    {
+        "path": "assets/gallery/handTatto.jpg.webp",
+        "bytes": 433544,
+        "width": 1843,
+        "height": 1447,
+        "format": "webp"
+    },
+    {
+        "path": "uploads/gallery/9be6b1c909214cc26849594ae3002a05.jpg.webp",
+        "bytes": 433544,
+        "width": 1843,
+        "height": 1447,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/gallery/handTatto.jpg.webp",
+        "bytes": 433544,
+        "width": 1843,
+        "height": 1447,
+        "format": "webp"
+    },
+    {
+        "path": "dist/uploads/gallery/9be6b1c909214cc26849594ae3002a05.jpg.webp",
+        "bytes": 433544,
+        "width": 1843,
+        "height": 1447,
+        "format": "webp"
+    },
+    {
+        "path": "assets/gallery/img2.jpeg.webp",
+        "bytes": 428256,
+        "width": 1920,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/gallery/img2.jpeg.webp",
+        "bytes": 428256,
+        "width": 1920,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "assets/gallery/image.jpg",
+        "bytes": 421282,
+        "width": 1950,
+        "height": 1108,
+        "format": "jpg"
+    },
+    {
+        "path": "dist/assets/gallery/image.jpg",
+        "bytes": 421282,
+        "width": 1950,
+        "height": 1108,
+        "format": "jpg"
+    },
+    {
+        "path": "assets/gallery/img11.jpeg",
+        "bytes": 410992,
+        "width": 1140,
+        "height": 1923,
+        "format": "jpeg"
+    },
+    {
+        "path": "uploads/gallery/8a992a4dde59e4dbd0a800c0a4f0efc1.jpg",
+        "bytes": 410992,
+        "width": 1140,
+        "height": 1923,
+        "format": "jpg"
+    },
+    {
+        "path": "dist/assets/gallery/img11.jpeg",
+        "bytes": 410992,
+        "width": 1140,
+        "height": 1923,
+        "format": "jpeg"
+    },
+    {
+        "path": "dist/uploads/gallery/8a992a4dde59e4dbd0a800c0a4f0efc1.jpg",
+        "bytes": 410992,
+        "width": 1140,
+        "height": 1923,
+        "format": "jpg"
+    },
+    {
+        "path": "assets/gallery/img3.jpeg",
+        "bytes": 400731,
+        "width": 1087,
+        "height": 1778,
+        "format": "jpeg"
+    },
+    {
+        "path": "dist/assets/gallery/img3.jpeg",
+        "bytes": 400731,
+        "width": 1087,
+        "height": 1778,
+        "format": "jpeg"
+    },
+    {
+        "path": "assets/gallery/img16.jpg",
+        "bytes": 387911,
+        "width": 1536,
+        "height": 2048,
+        "format": "jpg"
+    },
+    {
+        "path": "dist/assets/gallery/img16.jpg",
+        "bytes": 387911,
+        "width": 1536,
+        "height": 2048,
+        "format": "jpg"
+    },
+    {
+        "path": "assets/gallery/img17.jpg.webp",
+        "bytes": 383692,
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/gallery/img17.jpg.webp",
+        "bytes": 383692,
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "assets/gallery/img9.jpeg",
+        "bytes": 358915,
+        "width": 2048,
+        "height": 2048,
+        "format": "jpeg"
+    },
+    {
+        "path": "uploads/gallery/13e8aa247569e17f0572d5a1b79a3c33.jpg",
+        "bytes": 358915,
+        "width": 2048,
+        "height": 2048,
+        "format": "jpg"
+    },
+    {
+        "path": "dist/assets/gallery/img9.jpeg",
+        "bytes": 358915,
+        "width": 2048,
+        "height": 2048,
+        "format": "jpeg"
+    },
+    {
+        "path": "dist/uploads/gallery/13e8aa247569e17f0572d5a1b79a3c33.jpg",
+        "bytes": 358915,
+        "width": 2048,
+        "height": 2048,
+        "format": "jpg"
+    },
+    {
+        "path": "assets/gallery/img9.jpeg.webp",
+        "bytes": 346092,
+        "width": 1920,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "uploads/gallery/13e8aa247569e17f0572d5a1b79a3c33.jpg.webp",
+        "bytes": 346092,
+        "width": 1920,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/gallery/img9.jpeg.webp",
+        "bytes": 346092,
+        "width": 1920,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "dist/uploads/gallery/13e8aa247569e17f0572d5a1b79a3c33.jpg.webp",
+        "bytes": 346092,
+        "width": 1920,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "assets/gallery/legTattoo (1).jpeg",
+        "bytes": 334704,
+        "width": 2048,
+        "height": 2048,
+        "format": "jpeg"
+    },
+    {
+        "path": "uploads/gallery/2278bf34c4d4ec4df65a597e598e52f2.jpg",
+        "bytes": 334704,
+        "width": 2048,
+        "height": 2048,
+        "format": "jpg"
+    },
+    {
+        "path": "dist/assets/gallery/legTattoo (1).jpeg",
+        "bytes": 334704,
+        "width": 2048,
+        "height": 2048,
+        "format": "jpeg"
+    },
+    {
+        "path": "dist/uploads/gallery/2278bf34c4d4ec4df65a597e598e52f2.jpg",
+        "bytes": 334704,
+        "width": 2048,
+        "height": 2048,
+        "format": "jpg"
+    },
+    {
+        "path": "assets/piercing.png",
+        "bytes": 333384,
+        "width": 469,
+        "height": 532,
+        "format": "png"
+    },
+    {
+        "path": "dist/assets/piercing.png",
+        "bytes": 333384,
+        "width": 469,
+        "height": 532,
+        "format": "png"
+    },
+    {
+        "path": "assets/gallery/neckTattoo (1).jpeg.webp",
+        "bytes": 326352,
+        "width": 1920,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "uploads/gallery/1a452dfc63d3b21f658abe46819925d0.jpg.webp",
+        "bytes": 326352,
+        "width": 1920,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/gallery/neckTattoo (1).jpeg.webp",
+        "bytes": 326352,
+        "width": 1920,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "dist/uploads/gallery/1a452dfc63d3b21f658abe46819925d0.jpg.webp",
+        "bytes": 326352,
+        "width": 1920,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "assets/gallery/WhatsApp Image 2025-08-22 at 12.46.27.jpeg",
+        "bytes": 322631,
+        "width": 2048,
+        "height": 2048,
+        "format": "jpeg"
+    },
+    {
+        "path": "uploads/gallery/301576fff0fc4fe5536d46f78457f29b.jpg",
+        "bytes": 322631,
+        "width": 2048,
+        "height": 2048,
+        "format": "jpg"
+    },
+    {
+        "path": "dist/assets/gallery/WhatsApp Image 2025-08-22 at 12.46.27.jpeg",
+        "bytes": 322631,
+        "width": 2048,
+        "height": 2048,
+        "format": "jpeg"
+    },
+    {
+        "path": "dist/uploads/gallery/301576fff0fc4fe5536d46f78457f29b.jpg",
+        "bytes": 322631,
+        "width": 2048,
+        "height": 2048,
+        "format": "jpg"
+    },
+    {
+        "path": "assets/gallery/img14.jpeg.webp",
+        "bytes": 322590,
+        "width": 1562,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/gallery/img14.jpeg.webp",
+        "bytes": 322590,
+        "width": 1562,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "assets/gallery/neckTattoo (1).jpeg",
+        "bytes": 321013,
+        "width": 2048,
+        "height": 2048,
+        "format": "jpeg"
+    },
+    {
+        "path": "uploads/gallery/1a452dfc63d3b21f658abe46819925d0.jpg",
+        "bytes": 321013,
+        "width": 2048,
+        "height": 2048,
+        "format": "jpg"
+    },
+    {
+        "path": "dist/assets/gallery/neckTattoo (1).jpeg",
+        "bytes": 321013,
+        "width": 2048,
+        "height": 2048,
+        "format": "jpeg"
+    },
+    {
+        "path": "dist/uploads/gallery/1a452dfc63d3b21f658abe46819925d0.jpg",
+        "bytes": 321013,
+        "width": 2048,
+        "height": 2048,
+        "format": "jpg"
+    },
+    {
+        "path": "assets/gallery/legTattoo (1).jpeg.webp",
+        "bytes": 317970,
+        "width": 1920,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "uploads/gallery/2278bf34c4d4ec4df65a597e598e52f2.jpg.webp",
+        "bytes": 317970,
+        "width": 1920,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/gallery/legTattoo (1).jpeg.webp",
+        "bytes": 317970,
+        "width": 1920,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "dist/uploads/gallery/2278bf34c4d4ec4df65a597e598e52f2.jpg.webp",
+        "bytes": 317970,
+        "width": 1920,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "assets/gallery/img15.jpeg",
+        "bytes": 315883,
+        "width": 1124,
+        "height": 1834,
+        "format": "jpeg"
+    },
+    {
+        "path": "dist/assets/gallery/img15.jpeg",
+        "bytes": 315883,
+        "width": 1124,
+        "height": 1834,
+        "format": "jpeg"
+    },
+    {
+        "path": "assets/gallery/legTattoo (2).jpeg",
+        "bytes": 306809,
+        "width": 2048,
+        "height": 2048,
+        "format": "jpeg"
+    },
+    {
+        "path": "dist/assets/gallery/legTattoo (2).jpeg",
+        "bytes": 306809,
+        "width": 2048,
+        "height": 2048,
+        "format": "jpeg"
+    },
+    {
+        "path": "assets/gallery/legTattoo (2).jpeg.webp",
+        "bytes": 301718,
+        "width": 1920,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/gallery/legTattoo (2).jpeg.webp",
+        "bytes": 301718,
+        "width": 1920,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "assets/gallery/WhatsApp Image 2025-08-22 at 12.46.27.jpeg.webp",
+        "bytes": 300474,
+        "width": 1920,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "uploads/gallery/301576fff0fc4fe5536d46f78457f29b.jpg.webp",
+        "bytes": 300474,
+        "width": 1920,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/gallery/WhatsApp Image 2025-08-22 at 12.46.27.jpeg.webp",
+        "bytes": 300474,
+        "width": 1920,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "dist/uploads/gallery/301576fff0fc4fe5536d46f78457f29b.jpg.webp",
+        "bytes": 300474,
+        "width": 1920,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "assets/gallery/img10.jpeg",
+        "bytes": 295409,
+        "width": 2048,
+        "height": 2048,
+        "format": "jpeg"
+    },
+    {
+        "path": "dist/assets/gallery/img10.jpeg",
+        "bytes": 295409,
+        "width": 2048,
+        "height": 2048,
+        "format": "jpeg"
+    },
+    {
+        "path": "assets/gallery/hand.jpeg",
+        "bytes": 288882,
+        "width": 2048,
+        "height": 2048,
+        "format": "jpeg"
+    },
+    {
+        "path": "dist/assets/gallery/hand.jpeg",
+        "bytes": 288882,
+        "width": 2048,
+        "height": 2048,
+        "format": "jpeg"
+    },
+    {
+        "path": "assets/gallery/img6.jpeg",
+        "bytes": 278971,
+        "width": 2048,
+        "height": 2048,
+        "format": "jpeg"
+    },
+    {
+        "path": "dist/assets/gallery/img6.jpeg",
+        "bytes": 278971,
+        "width": 2048,
+        "height": 2048,
+        "format": "jpeg"
+    },
+    {
+        "path": "assets/gallery/img16.jpg.webp",
+        "bytes": 275470,
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/gallery/img16.jpg.webp",
+        "bytes": 275470,
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "assets/gallery/img13.jpeg",
+        "bytes": 268002,
+        "width": 2048,
+        "height": 2048,
+        "format": "jpeg"
+    },
+    {
+        "path": "dist/assets/gallery/img13.jpeg",
+        "bytes": 268002,
+        "width": 2048,
+        "height": 2048,
+        "format": "jpeg"
+    },
+    {
+        "path": "assets/gallery/img12.jpeg",
+        "bytes": 267248,
+        "width": 2048,
+        "height": 2048,
+        "format": "jpeg"
+    },
+    {
+        "path": "dist/assets/gallery/img12.jpeg",
+        "bytes": 267248,
+        "width": 2048,
+        "height": 2048,
+        "format": "jpeg"
+    },
+    {
+        "path": "assets/gallery/img10.jpeg.webp",
+        "bytes": 266730,
+        "width": 1920,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/gallery/img10.jpeg.webp",
+        "bytes": 266730,
+        "width": 1920,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "assets/gallery/hand.jpeg.webp",
+        "bytes": 257408,
+        "width": 1920,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/gallery/hand.jpeg.webp",
+        "bytes": 257408,
+        "width": 1920,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "assets/products/butterfly-navel-worn.png.webp",
+        "bytes": 254572,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/products/butterfly-navel-worn.png.webp",
+        "bytes": 254572,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "assets/gallery/img5.jpeg.webp",
+        "bytes": 250994,
+        "width": 1250,
+        "height": 1810,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/gallery/img5.jpeg.webp",
+        "bytes": 250994,
+        "width": 1250,
+        "height": 1810,
+        "format": "webp"
+    },
+    {
+        "path": "assets/gallery/img6.jpeg.webp",
+        "bytes": 250784,
+        "width": 1920,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/gallery/img6.jpeg.webp",
+        "bytes": 250784,
+        "width": 1920,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "assets/products/navel-bar-worn.png.webp",
+        "bytes": 243028,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/products/navel-bar-worn.png.webp",
+        "bytes": 243028,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "assets/gallery/img7.jpeg",
+        "bytes": 242968,
+        "width": 2048,
+        "height": 2048,
+        "format": "jpeg"
+    },
+    {
+        "path": "dist/assets/gallery/img7.jpeg",
+        "bytes": 242968,
+        "width": 2048,
+        "height": 2048,
+        "format": "jpeg"
+    },
+    {
+        "path": "assets/gallery/img13.jpeg.webp",
+        "bytes": 237266,
+        "width": 1920,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/gallery/img13.jpeg.webp",
+        "bytes": 237266,
+        "width": 1920,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "assets/gallery/img8.jpeg",
+        "bytes": 235962,
+        "width": 1077,
+        "height": 1166,
+        "format": "jpeg"
+    },
+    {
+        "path": "dist/assets/gallery/img8.jpeg",
+        "bytes": 235962,
+        "width": 1077,
+        "height": 1166,
+        "format": "jpeg"
+    },
+    {
+        "path": "assets/gallery/img4.jpeg",
+        "bytes": 235043,
+        "width": 2048,
+        "height": 2048,
+        "format": "jpeg"
+    },
+    {
+        "path": "dist/assets/gallery/img4.jpeg",
+        "bytes": 235043,
+        "width": 2048,
+        "height": 2048,
+        "format": "jpeg"
+    },
+    {
+        "path": "assets/logo.jpg",
+        "bytes": 231256,
+        "width": 1500,
+        "height": 1500,
+        "format": "jpg"
+    },
+    {
+        "path": "dist/assets/logo.jpg",
+        "bytes": 231256,
+        "width": 1500,
+        "height": 1500,
+        "format": "jpg"
+    },
+    {
+        "path": "assets/gallery/watercolor.jpeg",
+        "bytes": 225480,
+        "width": 2048,
+        "height": 2048,
+        "format": "jpeg"
+    },
+    {
+        "path": "dist/assets/gallery/watercolor.jpeg",
+        "bytes": 225480,
+        "width": 2048,
+        "height": 2048,
+        "format": "jpeg"
+    },
+    {
+        "path": "assets/gallery/img12.jpeg.webp",
+        "bytes": 221918,
+        "width": 1920,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/gallery/img12.jpeg.webp",
+        "bytes": 221918,
+        "width": 1920,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "assets/hero-tattoo-cutout.png.webp",
+        "bytes": 214556,
+        "width": 1086,
+        "height": 1448,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/hero-tattoo-cutout.png.webp",
+        "bytes": 214556,
+        "width": 1086,
+        "height": 1448,
+        "format": "webp"
+    },
+    {
+        "path": "assets/gallery/img7.jpeg.webp",
+        "bytes": 203994,
+        "width": 1920,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/gallery/img7.jpeg.webp",
+        "bytes": 203994,
+        "width": 1920,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "assets/about/owner.jpg",
+        "bytes": 203931,
+        "width": 1200,
+        "height": 1600,
+        "format": "jpg"
+    },
+    {
+        "path": "dist/assets/about/owner.jpg",
+        "bytes": 203931,
+        "width": 1200,
+        "height": 1600,
+        "format": "jpg"
+    },
+    {
+        "path": "assets/gallery/img4.jpeg.webp",
+        "bytes": 203438,
+        "width": 1920,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/gallery/img4.jpeg.webp",
+        "bytes": 203438,
+        "width": 1920,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "assets/gallery/img3.jpeg.webp",
+        "bytes": 197290,
+        "width": 1087,
+        "height": 1778,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/gallery/img3.jpeg.webp",
+        "bytes": 197290,
+        "width": 1087,
+        "height": 1778,
+        "format": "webp"
+    },
+    {
+        "path": "assets/gallery/hand (2).jpeg",
+        "bytes": 188044,
+        "width": 1535,
+        "height": 684,
+        "format": "jpeg"
+    },
+    {
+        "path": "dist/assets/gallery/hand (2).jpeg",
+        "bytes": 188044,
+        "width": 1535,
+        "height": 684,
+        "format": "jpeg"
+    },
+    {
+        "path": "assets/ideas/hero.png.webp",
+        "bytes": 184780,
+        "width": 1920,
+        "height": 1332,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/ideas/hero.png.webp",
+        "bytes": 184780,
+        "width": 1920,
+        "height": 1332,
+        "format": "webp"
+    },
+    {
+        "path": "assets/about/owner.jpg.webp",
+        "bytes": 183976,
+        "width": 1200,
+        "height": 1600,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/about/owner.jpg.webp",
+        "bytes": 183976,
+        "width": 1200,
+        "height": 1600,
+        "format": "webp"
+    },
+    {
+        "path": "assets/bgRemove_logo.png.webp",
+        "bytes": 182036,
+        "width": 1500,
+        "height": 1500,
+        "format": "webp"
+    },
+    {
+        "path": "assets/logo-removebg-preview.png.webp",
+        "bytes": 182036,
+        "width": 1500,
+        "height": 1500,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/bgRemove_logo.png.webp",
+        "bytes": 182036,
+        "width": 1500,
+        "height": 1500,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/logo-removebg-preview.png.webp",
+        "bytes": 182036,
+        "width": 1500,
+        "height": 1500,
+        "format": "webp"
+    },
+    {
+        "path": "assets/30+ Angel Tattoo Ideas for Men.jpeg",
+        "bytes": 179907,
+        "width": 736,
+        "height": 1125,
+        "format": "jpeg"
+    },
+    {
+        "path": "dist/assets/30+ Angel Tattoo Ideas for Men.jpeg",
+        "bytes": 179907,
+        "width": 736,
+        "height": 1125,
+        "format": "jpeg"
+    },
+    {
+        "path": "assets/gallery/watercolor.jpeg.webp",
+        "bytes": 172070,
+        "width": 1920,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/gallery/watercolor.jpeg.webp",
+        "bytes": 172070,
+        "width": 1920,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "assets/gallery/image.jpg.webp",
+        "bytes": 165468,
+        "width": 1920,
+        "height": 1091,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/gallery/image.jpg.webp",
+        "bytes": 165468,
+        "width": 1920,
+        "height": 1091,
+        "format": "webp"
+    },
+    {
+        "path": "assets/gallery/img11.jpeg.webp",
+        "bytes": 161848,
+        "width": 1138,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "uploads/gallery/8a992a4dde59e4dbd0a800c0a4f0efc1.jpg.webp",
+        "bytes": 161848,
+        "width": 1138,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/gallery/img11.jpeg.webp",
+        "bytes": 161848,
+        "width": 1138,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "dist/uploads/gallery/8a992a4dde59e4dbd0a800c0a4f0efc1.jpg.webp",
+        "bytes": 161848,
+        "width": 1138,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "assets/products/nose-ring-worn.png.webp",
+        "bytes": 161508,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/products/nose-ring-worn.png.webp",
+        "bytes": 161508,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "assets/products/flower-stud-worn.png.webp",
+        "bytes": 147698,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/products/flower-stud-worn.png.webp",
+        "bytes": 147698,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "assets/gallery/img15.jpeg.webp",
+        "bytes": 138920,
+        "width": 1124,
+        "height": 1834,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/gallery/img15.jpeg.webp",
+        "bytes": 138920,
+        "width": 1124,
+        "height": 1834,
+        "format": "webp"
+    },
+    {
+        "path": "assets/gallery/neckTattoo (2).jpeg.webp",
+        "bytes": 138770,
+        "width": 1080,
+        "height": 1080,
+        "format": "webp"
+    },
+    {
+        "path": "uploads/gallery/bb8b06a1f563e5a5bfe1ed9fad368b75.jpg.webp",
+        "bytes": 138770,
+        "width": 1080,
+        "height": 1080,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/gallery/neckTattoo (2).jpeg.webp",
+        "bytes": 138770,
+        "width": 1080,
+        "height": 1080,
+        "format": "webp"
+    },
+    {
+        "path": "dist/uploads/gallery/bb8b06a1f563e5a5bfe1ed9fad368b75.jpg.webp",
+        "bytes": 138770,
+        "width": 1080,
+        "height": 1080,
+        "format": "webp"
+    },
+    {
+        "path": "assets/logo.jpg.webp",
+        "bytes": 136300,
+        "width": 1500,
+        "height": 1500,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/logo.jpg.webp",
+        "bytes": 136300,
+        "width": 1500,
+        "height": 1500,
+        "format": "webp"
+    },
+    {
+        "path": "assets/products/gem-stud-worn.png.webp",
+        "bytes": 130396,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/products/gem-stud-worn.png.webp",
+        "bytes": 130396,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "assets/portrait-tattooed-man.jpg.webp",
+        "bytes": 125394,
+        "width": 1280,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/portrait-tattooed-man.jpg.webp",
+        "bytes": 125394,
+        "width": 1280,
+        "height": 1920,
+        "format": "webp"
+    },
+    {
+        "path": "assets/products/marquise-stud-worn.png.webp",
+        "bytes": 125118,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/products/marquise-stud-worn.png.webp",
+        "bytes": 125118,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "assets/gallery/img8.jpeg.webp",
+        "bytes": 116670,
+        "width": 1077,
+        "height": 1166,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/gallery/img8.jpeg.webp",
+        "bytes": 116670,
+        "width": 1077,
+        "height": 1166,
+        "format": "webp"
+    },
+    {
+        "path": "assets/products/ball-nose-stud-worn.png.webp",
+        "bytes": 114828,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/products/ball-nose-stud-worn.png.webp",
+        "bytes": 114828,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "assets/ideas/realism.jpeg",
+        "bytes": 112713,
+        "width": 722,
+        "height": 1023,
+        "format": "jpeg"
+    },
+    {
+        "path": "uploads/ideas/2799f1475a7a38ef47d809d7959f5a42.jpg",
+        "bytes": 112713,
+        "width": 722,
+        "height": 1023,
+        "format": "jpg"
+    },
+    {
+        "path": "dist/assets/ideas/realism.jpeg",
+        "bytes": 112713,
+        "width": 722,
+        "height": 1023,
+        "format": "jpeg"
+    },
+    {
+        "path": "dist/uploads/ideas/2799f1475a7a38ef47d809d7959f5a42.jpg",
+        "bytes": 112713,
+        "width": 722,
+        "height": 1023,
+        "format": "jpg"
+    },
+    {
+        "path": "assets/gallery/neckTattoo (2).jpeg",
+        "bytes": 111333,
+        "width": 1080,
+        "height": 1080,
+        "format": "jpeg"
+    },
+    {
+        "path": "uploads/gallery/bb8b06a1f563e5a5bfe1ed9fad368b75.jpg",
+        "bytes": 111333,
+        "width": 1080,
+        "height": 1080,
+        "format": "jpg"
+    },
+    {
+        "path": "dist/assets/gallery/neckTattoo (2).jpeg",
+        "bytes": 111333,
+        "width": 1080,
+        "height": 1080,
+        "format": "jpeg"
+    },
+    {
+        "path": "dist/uploads/gallery/bb8b06a1f563e5a5bfe1ed9fad368b75.jpg",
+        "bytes": 111333,
+        "width": 1080,
+        "height": 1080,
+        "format": "jpg"
+    },
+    {
+        "path": "assets/products/crystal-hoop-worn.png.webp",
+        "bytes": 108626,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/products/crystal-hoop-worn.png.webp",
+        "bytes": 108626,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "assets/products/heart-stud-worn.png.webp",
+        "bytes": 107944,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/products/heart-stud-worn.png.webp",
+        "bytes": 107944,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "assets/products/moon-stud-worn.png.webp",
+        "bytes": 106370,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/products/moon-stud-worn.png.webp",
+        "bytes": 106370,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "assets/ideas/coverup.jpeg",
+        "bytes": 103477,
+        "width": 700,
+        "height": 746,
+        "format": "jpeg"
+    },
+    {
+        "path": "uploads/ideas/05f4120300693a32454a6d83a92acd72.jpg",
+        "bytes": 103477,
+        "width": 700,
+        "height": 746,
+        "format": "jpg"
+    },
+    {
+        "path": "dist/assets/ideas/coverup.jpeg",
+        "bytes": 103477,
+        "width": 700,
+        "height": 746,
+        "format": "jpeg"
+    },
+    {
+        "path": "dist/uploads/ideas/05f4120300693a32454a6d83a92acd72.jpg",
+        "bytes": 103477,
+        "width": 700,
+        "height": 746,
+        "format": "jpg"
+    },
+    {
+        "path": "assets/products/opal-stud-worn.png.webp",
+        "bytes": 102840,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/products/opal-stud-worn.png.webp",
+        "bytes": 102840,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "assets/products/star-stud-worn.png.webp",
+        "bytes": 102024,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/products/star-stud-worn.png.webp",
+        "bytes": 102024,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "assets/products/triple-gem-stud-worn.png.webp",
+        "bytes": 101426,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/products/triple-gem-stud-worn.png.webp",
+        "bytes": 101426,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "assets/about/shop1.jpg",
+        "bytes": 101361,
+        "width": 703,
+        "height": 703,
+        "format": "jpg"
+    },
+    {
+        "path": "dist/assets/about/shop1.jpg",
+        "bytes": 101361,
+        "width": 703,
+        "height": 703,
+        "format": "jpg"
+    },
+    {
+        "path": "assets/reviews-background.png.webp",
+        "bytes": 100598,
+        "width": 1536,
+        "height": 1024,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/reviews-background.png-CK8IvNTL.webp",
+        "bytes": 100598,
+        "width": 1536,
+        "height": 1024,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/reviews-background.png.webp",
+        "bytes": 100598,
+        "width": 1536,
+        "height": 1024,
+        "format": "webp"
+    },
+    {
+        "path": "assets/ideas/coverup.jpeg.webp",
+        "bytes": 99732,
+        "width": 700,
+        "height": 746,
+        "format": "webp"
+    },
+    {
+        "path": "uploads/ideas/05f4120300693a32454a6d83a92acd72.jpg.webp",
+        "bytes": 99732,
+        "width": 700,
+        "height": 746,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/ideas/coverup.jpeg.webp",
+        "bytes": 99732,
+        "width": 700,
+        "height": 746,
+        "format": "webp"
+    },
+    {
+        "path": "dist/uploads/ideas/05f4120300693a32454a6d83a92acd72.jpg.webp",
+        "bytes": 99732,
+        "width": 700,
+        "height": 746,
+        "format": "webp"
+    },
+    {
+        "path": "assets/hero.jpeg",
+        "bytes": 98735,
+        "width": 588,
+        "height": 680,
+        "format": "jpeg"
+    },
+    {
+        "path": "uploads/ideas/e3332bdb3019a0ea8bbd16c6f0ffba06.jpg",
+        "bytes": 98735,
+        "width": 588,
+        "height": 680,
+        "format": "jpg"
+    },
+    {
+        "path": "dist/assets/hero.jpeg",
+        "bytes": 98735,
+        "width": 588,
+        "height": 680,
+        "format": "jpeg"
+    },
+    {
+        "path": "dist/uploads/ideas/e3332bdb3019a0ea8bbd16c6f0ffba06.jpg",
+        "bytes": 98735,
+        "width": 588,
+        "height": 680,
+        "format": "jpg"
+    },
+    {
+        "path": "assets/hero.jpeg.webp",
+        "bytes": 95836,
+        "width": 588,
+        "height": 680,
+        "format": "webp"
+    },
+    {
+        "path": "uploads/ideas/e3332bdb3019a0ea8bbd16c6f0ffba06.jpg.webp",
+        "bytes": 95836,
+        "width": 588,
+        "height": 680,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/hero.jpeg.webp",
+        "bytes": 95836,
+        "width": 588,
+        "height": 680,
+        "format": "webp"
+    },
+    {
+        "path": "dist/uploads/ideas/e3332bdb3019a0ea8bbd16c6f0ffba06.jpg.webp",
+        "bytes": 95836,
+        "width": 588,
+        "height": 680,
+        "format": "webp"
+    },
+    {
+        "path": "assets/products/horseshoe-worn.png.webp",
+        "bytes": 95688,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/products/horseshoe-worn.png.webp",
+        "bytes": 95688,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "assets/30+ Angel Tattoo Ideas for Men.jpeg.webp",
+        "bytes": 94682,
+        "width": 736,
+        "height": 1125,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/30+ Angel Tattoo Ideas for Men.jpeg.webp",
+        "bytes": 94682,
+        "width": 736,
+        "height": 1125,
+        "format": "webp"
+    },
+    {
+        "path": "assets/gallery/hand (2).jpeg.webp",
+        "bytes": 94298,
+        "width": 1535,
+        "height": 684,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/gallery/hand (2).jpeg.webp",
+        "bytes": 94298,
+        "width": 1535,
+        "height": 684,
+        "format": "webp"
+    },
+    {
+        "path": "assets/ideas/customTatoo.jpeg",
+        "bytes": 90611,
+        "width": 736,
+        "height": 920,
+        "format": "jpeg"
+    },
+    {
+        "path": "uploads/ideas/f2cf8bea6e26b7f30c3ec9e7840a91da.jpg",
+        "bytes": 90611,
+        "width": 736,
+        "height": 920,
+        "format": "jpg"
+    },
+    {
+        "path": "dist/assets/ideas/customTatoo.jpeg",
+        "bytes": 90611,
+        "width": 736,
+        "height": 920,
+        "format": "jpeg"
+    },
+    {
+        "path": "dist/uploads/ideas/f2cf8bea6e26b7f30c3ec9e7840a91da.jpg",
+        "bytes": 90611,
+        "width": 736,
+        "height": 920,
+        "format": "jpg"
+    },
+    {
+        "path": "assets/products/beaded-hoop-worn.png.webp",
+        "bytes": 88490,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/products/beaded-hoop-worn.png.webp",
+        "bytes": 88490,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "assets/about/Shop.jpeg",
+        "bytes": 87614,
+        "width": 960,
+        "height": 720,
+        "format": "jpeg"
+    },
+    {
+        "path": "dist/assets/about/Shop.jpeg",
+        "bytes": 87614,
+        "width": 960,
+        "height": 720,
+        "format": "jpeg"
+    },
+    {
+        "path": "assets/ideas/japanease.jpeg",
+        "bytes": 85504,
+        "width": 608,
+        "height": 581,
+        "format": "jpeg"
+    },
+    {
+        "path": "dist/assets/ideas/japanease.jpeg",
+        "bytes": 85504,
+        "width": 608,
+        "height": 581,
+        "format": "jpeg"
+    },
+    {
+        "path": "assets/ideas/idea01.jpg",
+        "bytes": 84184,
+        "width": 736,
+        "height": 736,
+        "format": "jpg"
+    },
+    {
+        "path": "dist/assets/ideas/idea01.jpg",
+        "bytes": 84184,
+        "width": 736,
+        "height": 736,
+        "format": "jpg"
+    },
+    {
+        "path": "assets/ideas/realism.jpeg.webp",
+        "bytes": 83806,
+        "width": 722,
+        "height": 1023,
+        "format": "webp"
+    },
+    {
+        "path": "uploads/ideas/2799f1475a7a38ef47d809d7959f5a42.jpg.webp",
+        "bytes": 83806,
+        "width": 722,
+        "height": 1023,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/ideas/realism.jpeg.webp",
+        "bytes": 83806,
+        "width": 722,
+        "height": 1023,
+        "format": "webp"
+    },
+    {
+        "path": "dist/uploads/ideas/2799f1475a7a38ef47d809d7959f5a42.jpg.webp",
+        "bytes": 83806,
+        "width": 722,
+        "height": 1023,
+        "format": "webp"
+    },
+    {
+        "path": "assets/ideas/minimal.jpeg",
+        "bytes": 80967,
+        "width": 736,
+        "height": 1308,
+        "format": "jpeg"
+    },
+    {
+        "path": "dist/assets/ideas/minimal.jpeg",
+        "bytes": 80967,
+        "width": 736,
+        "height": 1308,
+        "format": "jpeg"
+    },
+    {
+        "path": "assets/ideas/download.jpeg",
+        "bytes": 77896,
+        "width": 720,
+        "height": 827,
+        "format": "jpeg"
+    },
+    {
+        "path": "uploads/ideas/416c290a85ed577e25b0bddd5800f45a.jpg",
+        "bytes": 77896,
+        "width": 720,
+        "height": 827,
+        "format": "jpg"
+    },
+    {
+        "path": "uploads/ideas/6e4e7c3c3a66f4f76b2231be06138d71.jpg",
+        "bytes": 77896,
+        "width": 720,
+        "height": 827,
+        "format": "jpg"
+    },
+    {
+        "path": "dist/assets/ideas/download.jpeg",
+        "bytes": 77896,
+        "width": 720,
+        "height": 827,
+        "format": "jpeg"
+    },
+    {
+        "path": "dist/uploads/ideas/416c290a85ed577e25b0bddd5800f45a.jpg",
+        "bytes": 77896,
+        "width": 720,
+        "height": 827,
+        "format": "jpg"
+    },
+    {
+        "path": "dist/uploads/ideas/6e4e7c3c3a66f4f76b2231be06138d71.jpg",
+        "bytes": 77896,
+        "width": 720,
+        "height": 827,
+        "format": "jpg"
+    },
+    {
+        "path": "assets/about/shop.jpg",
+        "bytes": 75770,
+        "width": 562,
+        "height": 703,
+        "format": "jpg"
+    },
+    {
+        "path": "dist/assets/about/shop.jpg",
+        "bytes": 75770,
+        "width": 562,
+        "height": 703,
+        "format": "jpg"
+    },
+    {
+        "path": "assets/about/Shop.jpeg.webp",
+        "bytes": 73030,
+        "width": 960,
+        "height": 720,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/about/Shop.jpeg.webp",
+        "bytes": 73030,
+        "width": 960,
+        "height": 720,
+        "format": "webp"
+    },
+    {
+        "path": "assets/ideas/idea (2).jpeg",
+        "bytes": 72579,
+        "width": 735,
+        "height": 927,
+        "format": "jpeg"
+    },
+    {
+        "path": "uploads/ideas/d6ee100ca4f4f9f8c0b7b78e232df661.jpg",
+        "bytes": 72579,
+        "width": 735,
+        "height": 927,
+        "format": "jpg"
+    },
+    {
+        "path": "dist/assets/ideas/idea (2).jpeg",
+        "bytes": 72579,
+        "width": 735,
+        "height": 927,
+        "format": "jpeg"
+    },
+    {
+        "path": "dist/uploads/ideas/d6ee100ca4f4f9f8c0b7b78e232df661.jpg",
+        "bytes": 72579,
+        "width": 735,
+        "height": 927,
+        "format": "jpg"
+    },
+    {
+        "path": "assets/ideas/customTatoo.jpeg.webp",
+        "bytes": 70326,
+        "width": 736,
+        "height": 920,
+        "format": "webp"
+    },
+    {
+        "path": "uploads/ideas/f2cf8bea6e26b7f30c3ec9e7840a91da.jpg.webp",
+        "bytes": 70326,
+        "width": 736,
+        "height": 920,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/ideas/customTatoo.jpeg.webp",
+        "bytes": 70326,
+        "width": 736,
+        "height": 920,
+        "format": "webp"
+    },
+    {
+        "path": "dist/uploads/ideas/f2cf8bea6e26b7f30c3ec9e7840a91da.jpg.webp",
+        "bytes": 70326,
+        "width": 736,
+        "height": 920,
+        "format": "webp"
+    },
+    {
+        "path": "assets/@nonsalemwitch.jpeg",
+        "bytes": 68712,
+        "width": 512,
+        "height": 640,
+        "format": "jpeg"
+    },
+    {
+        "path": "dist/assets/@nonsalemwitch.jpeg",
+        "bytes": 68712,
+        "width": 512,
+        "height": 640,
+        "format": "jpeg"
+    },
+    {
+        "path": "assets/ideas/idea (3).jpeg",
+        "bytes": 66302,
+        "width": 736,
+        "height": 966,
+        "format": "jpeg"
+    },
+    {
+        "path": "uploads/ideas/5c67f12158457d527e9b9ffb3a47c8d9.jpg",
+        "bytes": 66302,
+        "width": 736,
+        "height": 966,
+        "format": "jpg"
+    },
+    {
+        "path": "dist/assets/ideas/idea (3).jpeg",
+        "bytes": 66302,
+        "width": 736,
+        "height": 966,
+        "format": "jpeg"
+    },
+    {
+        "path": "dist/uploads/ideas/5c67f12158457d527e9b9ffb3a47c8d9.jpg",
+        "bytes": 66302,
+        "width": 736,
+        "height": 966,
+        "format": "jpg"
+    },
+    {
+        "path": "assets/ideas/download (1).jpeg",
+        "bytes": 66116,
+        "width": 736,
+        "height": 862,
+        "format": "jpeg"
+    },
+    {
+        "path": "uploads/ideas/9250e8ab07982406502ca9a6fb1f8dd6.jpg",
+        "bytes": 66116,
+        "width": 736,
+        "height": 862,
+        "format": "jpg"
+    },
+    {
+        "path": "uploads/ideas/f335febe66d516436e257193516c5f02.jpg",
+        "bytes": 66116,
+        "width": 736,
+        "height": 862,
+        "format": "jpg"
+    },
+    {
+        "path": "dist/assets/ideas/download (1).jpeg",
+        "bytes": 66116,
+        "width": 736,
+        "height": 862,
+        "format": "jpeg"
+    },
+    {
+        "path": "dist/uploads/ideas/9250e8ab07982406502ca9a6fb1f8dd6.jpg",
+        "bytes": 66116,
+        "width": 736,
+        "height": 862,
+        "format": "jpg"
+    },
+    {
+        "path": "dist/uploads/ideas/f335febe66d516436e257193516c5f02.jpg",
+        "bytes": 66116,
+        "width": 736,
+        "height": 862,
+        "format": "jpg"
+    },
+    {
+        "path": "assets/@nonsalemwitch.jpeg.webp",
+        "bytes": 61070,
+        "width": 512,
+        "height": 640,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/@nonsalemwitch.jpeg.webp",
+        "bytes": 61070,
+        "width": 512,
+        "height": 640,
+        "format": "webp"
+    },
+    {
+        "path": "assets/ideas/download.jpeg.webp",
+        "bytes": 60120,
+        "width": 720,
+        "height": 827,
+        "format": "webp"
+    },
+    {
+        "path": "uploads/ideas/416c290a85ed577e25b0bddd5800f45a.jpg.webp",
+        "bytes": 60120,
+        "width": 720,
+        "height": 827,
+        "format": "webp"
+    },
+    {
+        "path": "uploads/ideas/6e4e7c3c3a66f4f76b2231be06138d71.jpg.webp",
+        "bytes": 60120,
+        "width": 720,
+        "height": 827,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/ideas/download.jpeg.webp",
+        "bytes": 60120,
+        "width": 720,
+        "height": 827,
+        "format": "webp"
+    },
+    {
+        "path": "dist/uploads/ideas/416c290a85ed577e25b0bddd5800f45a.jpg.webp",
+        "bytes": 60120,
+        "width": 720,
+        "height": 827,
+        "format": "webp"
+    },
+    {
+        "path": "dist/uploads/ideas/6e4e7c3c3a66f4f76b2231be06138d71.jpg.webp",
+        "bytes": 60120,
+        "width": 720,
+        "height": 827,
+        "format": "webp"
+    },
+    {
+        "path": "assets/piercing-hero-reference.png.webp",
+        "bytes": 57628,
+        "width": 1920,
+        "height": 640,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/piercing-hero-reference.png.webp",
+        "bytes": 57628,
+        "width": 1920,
+        "height": 640,
+        "format": "webp"
+    },
+    {
+        "path": "assets/ideas/minimal.jpeg.webp",
+        "bytes": 52650,
+        "width": 736,
+        "height": 1308,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/ideas/minimal.jpeg.webp",
+        "bytes": 52650,
+        "width": 736,
+        "height": 1308,
+        "format": "webp"
+    },
+    {
+        "path": "assets/about/download.jpeg",
+        "bytes": 52177,
+        "width": 564,
+        "height": 575,
+        "format": "jpeg"
+    },
+    {
+        "path": "dist/assets/about/download.jpeg",
+        "bytes": 52177,
+        "width": 564,
+        "height": 575,
+        "format": "jpeg"
+    },
+    {
+        "path": "assets/ideas/plunisian.jpeg",
+        "bytes": 50933,
+        "width": 564,
+        "height": 697,
+        "format": "jpeg"
+    },
+    {
+        "path": "dist/assets/ideas/plunisian.jpeg",
+        "bytes": 50933,
+        "width": 564,
+        "height": 697,
+        "format": "jpeg"
+    },
+    {
+        "path": "assets/products/butterfly-navel.png.webp",
+        "bytes": 50162,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/products/butterfly-navel.png.webp",
+        "bytes": 50162,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "assets/ideas/idea (4).jpeg",
+        "bytes": 49115,
+        "width": 564,
+        "height": 661,
+        "format": "jpeg"
+    },
+    {
+        "path": "dist/assets/ideas/idea (4).jpeg",
+        "bytes": 49115,
+        "width": 564,
+        "height": 661,
+        "format": "jpeg"
+    },
+    {
+        "path": "assets/about/shop1.jpg.webp",
+        "bytes": 48706,
+        "width": 703,
+        "height": 703,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/about/shop1.jpg.webp",
+        "bytes": 48706,
+        "width": 703,
+        "height": 703,
+        "format": "webp"
+    },
+    {
+        "path": "assets/ideas/japanease.jpeg.webp",
+        "bytes": 48620,
+        "width": 608,
+        "height": 581,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/ideas/japanease.jpeg.webp",
+        "bytes": 48620,
+        "width": 608,
+        "height": 581,
+        "format": "webp"
+    },
+    {
+        "path": "assets/ideas/download (1).jpeg.webp",
+        "bytes": 46280,
+        "width": 736,
+        "height": 862,
+        "format": "webp"
+    },
+    {
+        "path": "uploads/ideas/9250e8ab07982406502ca9a6fb1f8dd6.jpg.webp",
+        "bytes": 46280,
+        "width": 736,
+        "height": 862,
+        "format": "webp"
+    },
+    {
+        "path": "uploads/ideas/f335febe66d516436e257193516c5f02.jpg.webp",
+        "bytes": 46280,
+        "width": 736,
+        "height": 862,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/ideas/download (1).jpeg.webp",
+        "bytes": 46280,
+        "width": 736,
+        "height": 862,
+        "format": "webp"
+    },
+    {
+        "path": "dist/uploads/ideas/9250e8ab07982406502ca9a6fb1f8dd6.jpg.webp",
+        "bytes": 46280,
+        "width": 736,
+        "height": 862,
+        "format": "webp"
+    },
+    {
+        "path": "dist/uploads/ideas/f335febe66d516436e257193516c5f02.jpg.webp",
+        "bytes": 46280,
+        "width": 736,
+        "height": 862,
+        "format": "webp"
+    },
+    {
+        "path": "assets/ideas/idea (2).jpeg.webp",
+        "bytes": 44902,
+        "width": 735,
+        "height": 927,
+        "format": "webp"
+    },
+    {
+        "path": "uploads/ideas/d6ee100ca4f4f9f8c0b7b78e232df661.jpg.webp",
+        "bytes": 44902,
+        "width": 735,
+        "height": 927,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/ideas/idea (2).jpeg.webp",
+        "bytes": 44902,
+        "width": 735,
+        "height": 927,
+        "format": "webp"
+    },
+    {
+        "path": "dist/uploads/ideas/d6ee100ca4f4f9f8c0b7b78e232df661.jpg.webp",
+        "bytes": 44902,
+        "width": 735,
+        "height": 927,
+        "format": "webp"
+    },
+    {
+        "path": "assets/ideas/idea01.jpg.webp",
+        "bytes": 44894,
+        "width": 736,
+        "height": 736,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/ideas/idea01.jpg.webp",
+        "bytes": 44894,
+        "width": 736,
+        "height": 736,
+        "format": "webp"
+    },
+    {
+        "path": "assets/products/marquise-stud.png.webp",
+        "bytes": 44798,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/products/marquise-stud.png.webp",
+        "bytes": 44798,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "assets/products/moon-stud.png.webp",
+        "bytes": 42954,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/products/moon-stud.png.webp",
+        "bytes": 42954,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "assets/ideas/idea (1).jpeg",
+        "bytes": 42200,
+        "width": 736,
+        "height": 736,
+        "format": "jpeg"
+    },
+    {
+        "path": "dist/assets/ideas/idea (1).jpeg",
+        "bytes": 42200,
+        "width": 736,
+        "height": 736,
+        "format": "jpeg"
+    },
+    {
+        "path": "assets/ideas/idea (3).jpeg.webp",
+        "bytes": 40528,
+        "width": 736,
+        "height": 966,
+        "format": "webp"
+    },
+    {
+        "path": "uploads/ideas/5c67f12158457d527e9b9ffb3a47c8d9.jpg.webp",
+        "bytes": 40528,
+        "width": 736,
+        "height": 966,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/ideas/idea (3).jpeg.webp",
+        "bytes": 40528,
+        "width": 736,
+        "height": 966,
+        "format": "webp"
+    },
+    {
+        "path": "dist/uploads/ideas/5c67f12158457d527e9b9ffb3a47c8d9.jpg.webp",
+        "bytes": 40528,
+        "width": 736,
+        "height": 966,
+        "format": "webp"
+    },
+    {
+        "path": "assets/products/navel-bar.png.webp",
+        "bytes": 39844,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/products/navel-bar.png.webp",
+        "bytes": 39844,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "assets/ideas/idea (4).jpeg.webp",
+        "bytes": 39100,
+        "width": 564,
+        "height": 661,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/ideas/idea (4).jpeg.webp",
+        "bytes": 39100,
+        "width": 564,
+        "height": 661,
+        "format": "webp"
+    },
+    {
+        "path": "assets/products/flower-stud.png.webp",
+        "bytes": 38672,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/products/flower-stud.png.webp",
+        "bytes": 38672,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "assets/about/download.jpeg.webp",
+        "bytes": 38346,
+        "width": 564,
+        "height": 575,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/about/download.jpeg.webp",
+        "bytes": 38346,
+        "width": 564,
+        "height": 575,
+        "format": "webp"
+    },
+    {
+        "path": "assets/ideas/plunisian.jpeg.webp",
+        "bytes": 35654,
+        "width": 564,
+        "height": 697,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/ideas/plunisian.jpeg.webp",
+        "bytes": 35654,
+        "width": 564,
+        "height": 697,
+        "format": "webp"
+    },
+    {
+        "path": "assets/about/shop.jpg.webp",
+        "bytes": 35334,
+        "width": 562,
+        "height": 703,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/about/shop.jpg.webp",
+        "bytes": 35334,
+        "width": 562,
+        "height": 703,
+        "format": "webp"
+    },
+    {
+        "path": "assets/products/crystal-hoop.png.webp",
+        "bytes": 35088,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/products/crystal-hoop.png.webp",
+        "bytes": 35088,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "assets/products/triple-gem-stud.png.webp",
+        "bytes": 32034,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/products/triple-gem-stud.png.webp",
+        "bytes": 32034,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "assets/products/beaded-hoop.png.webp",
+        "bytes": 31484,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/products/beaded-hoop.png.webp",
+        "bytes": 31484,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "assets/products/horseshoe.png.webp",
+        "bytes": 28814,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/products/horseshoe.png.webp",
+        "bytes": 28814,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "assets/products/heart-stud.png.webp",
+        "bytes": 28746,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/products/heart-stud.png.webp",
+        "bytes": 28746,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "assets/ideas/idea (1).jpeg.webp",
+        "bytes": 26730,
+        "width": 736,
+        "height": 736,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/ideas/idea (1).jpeg.webp",
+        "bytes": 26730,
+        "width": 736,
+        "height": 736,
+        "format": "webp"
+    },
+    {
+        "path": "assets/products/star-stud.png.webp",
+        "bytes": 26486,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/products/star-stud.png.webp",
+        "bytes": 26486,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "assets/products/tattoo-care.png.webp",
+        "bytes": 24606,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/products/tattoo-care.png.webp",
+        "bytes": 24606,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "assets/piercing.png.webp",
+        "bytes": 24494,
+        "width": 469,
+        "height": 532,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/piercing.png.webp",
+        "bytes": 24494,
+        "width": 469,
+        "height": 532,
+        "format": "webp"
+    },
+    {
+        "path": "assets/products/nose-ring.png.webp",
+        "bytes": 23754,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/products/nose-ring.png.webp",
+        "bytes": 23754,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "assets/products/opal-stud.png.webp",
+        "bytes": 23428,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/products/opal-stud.png.webp",
+        "bytes": 23428,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "assets/products/gem-stud.png.webp",
+        "bytes": 23020,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/products/gem-stud.png.webp",
+        "bytes": 23020,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "assets/products/ball-nose-stud.png.webp",
+        "bytes": 20720,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/products/ball-nose-stud.png.webp",
+        "bytes": 20720,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "assets/products/piercing-care.png.webp",
+        "bytes": 16296,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/products/piercing-care.png.webp",
+        "bytes": 16296,
+        "width": 1254,
+        "height": 1254,
+        "format": "webp"
+    },
+    {
+        "path": "dist/assets/favicon-DunqY-IU.ico",
+        "bytes": 10361,
+        "width": 48,
+        "height": 48,
+        "format": "ico"
+    },
+    {
+        "path": "assets/seo/og-image.jpg",
+        "bytes": 0,
+        "width": null,
+        "height": null,
+        "format": "jpg"
+    },
+    {
+        "path": "dist/assets/seo/og-image.jpg",
+        "bytes": 0,
+        "width": null,
+        "height": null,
+        "format": "jpg"
+    }
+]

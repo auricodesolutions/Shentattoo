@@ -1,0 +1,348 @@
+/* About styles. */
+.studio {
+  background: var(--ivory);
+  color: #24251f;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 11%;
+  align-items: center;
+}
+
+.studio-images {
+  position: relative;
+  padding: 0 65px 65px 0;
+}
+
+.studio-main {
+  width: 100%;
+  height: 470px;
+  object-fit: cover;
+  filter: grayscale(1);
+}
+
+.studio-detail {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 48%;
+  height: 215px;
+  object-fit: cover;
+  border: 8px solid var(--ivory);
+}
+
+.image-caption {
+  font-size: 8px;
+  letter-spacing: 2px;
+  position: absolute;
+  bottom: 40px;
+  left: 0;
+}
+
+.image-mark {
+  position: absolute;
+  right: 30px;
+  top: 30px;
+  width: 95px;
+  height: 95px;
+  background: var(--gold);
+  border-radius: 50%;
+  font: 60px Georgia;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: rotate(-10deg);
+}
+
+.image-mark span {
+  font-size: 18px;
+}
+
+.studio-copy h2 {
+  font-size: clamp(38px,4.2vw,64px);
+  line-height: 1.08;
+  letter-spacing: -1.5px;
+  margin-bottom: 28px;
+}
+
+.studio-copy>p:not(.eyebrow) {
+  font-size: 13px;
+  line-height: 1.9;
+  color: #68695f;
+  max-width: 430px;
+}
+
+.studio-signature {
+  margin-top: 35px;
+  border-top: 1px solid #24251f25;
+  padding-top: 25px;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  font: italic 42px 'Cormorant Garamond',Georgia,serif;
+}
+
+.studio-signature span {
+  font: 8px/1.8 'DM Sans',sans-serif;
+  letter-spacing: 2px;
+  color: #77786c;
+}
+
+@media (max-width:1050px) {
+  .studio {
+    gap: 6%;
+  }
+
+}
+
+@media (max-width:1050px) {
+  .studio-main {
+    height: 400px;
+  }
+
+}
+
+@media (max-width:1050px) {
+  .studio-images {
+    padding-right: 40px;
+  }
+
+}
+
+@media (max-width:1050px) {
+  .studio-detail {
+    height: 170px;
+  }
+
+}
+
+@media (max-width:1050px) {
+  .image-mark {
+    width: 70px;
+    height: 70px;
+    font-size: 40px;
+    right: 15px;
+  }
+
+}
+
+@media (max-width:760px) {
+  .studio {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+}
+
+@media (max-width:760px) {
+  .studio-images {
+    max-width: 480px;
+    padding-right: 65px;
+    padding-bottom: 50px;
+  }
+
+}
+
+@media (max-width:760px) {
+  .studio-main {
+    height: 390px;
+  }
+
+}
+
+@media (max-width:760px) {
+  .studio-detail {
+    height: 190px;
+  }
+
+}
+
+@media (max-width:760px) {
+  .image-caption {
+    bottom: 25px;
+  }
+
+}
+
+@media (max-width:760px) {
+  .image-mark {
+    right: 25px;
+  }
+
+}
+
+@media (max-width:760px) {
+  .studio-copy h2 {
+    font-size: 44px;
+  }
+
+}
+
+@media (max-width:760px) {
+  .studio-copy>p:not(.eyebrow) {
+    max-width: none;
+  }
+
+}
+
+.our-story {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #10110f;
+  padding: 85px 8% 75px;
+  text-align: center;
+  min-height: 730px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.story-background {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 40%;
+  filter: grayscale(1);
+  z-index: -3;
+}
+
+.story-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg,#050605d9,#050605a6 50%,#050605d9),linear-gradient(0deg,#050605a6,transparent 50%,#05060566);
+  z-index: -2;
+}
+
+.story-content {
+  width: 100%;
+  max-width: 1130px;
+  margin: auto;
+}
+
+.story-content .eyebrow {
+  justify-content: center;
+  color: #d8bd8e;
+  font-size: 9px;
+  margin-bottom: 22px;
+}
+
+.story-content h2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  font-family: 'Cormorant Garamond',Georgia,serif;
+  font-size: clamp(42px,4.8vw,72px);
+  font-weight: 600;
+  letter-spacing: -1px;
+  color: var(--gold);
+  margin-bottom: 44px;
+}
+
+.story-content h2 span {
+  font-size: .65em;
+  font-weight: 400;
+}
+
+.story-content>p:not(.eyebrow) {
+  font-size: clamp(15px,1.45vw,21px);
+  line-height: 1.85;
+  color: #f0eee8;
+  margin: 0 auto 30px;
+  text-wrap: pretty;
+  text-shadow: 0 2px 8px #0008;
+}
+
+.story-content>p.story-welcome {
+  color: #dec18c;
+  font-weight: 600;
+  margin: 35px auto 12px;
+}
+
+.story-content .text-link {
+  color: #e5d5b9;
+}
+
+@media (max-width:760px) {
+  .our-story {
+    padding: 65px 7%;
+    min-height: 0;
+  }
+
+}
+
+@media (max-width:760px) {
+  .story-background {
+    object-position: 58% center;
+  }
+
+}
+
+@media (max-width:760px) {
+  .story-overlay {
+    background: #050605c9;
+  }
+
+}
+
+@media (max-width:760px) {
+  .story-content h2 {
+    gap: 12px;
+    font-size: 42px;
+    margin-bottom: 28px;
+  }
+
+}
+
+@media (max-width:760px) {
+  .story-content>p:not(.eyebrow) {
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 23px;
+  }
+
+}
+
+@media (max-width:760px) {
+  .story-content>p.story-welcome {
+    margin-top: 30px;
+  }
+
+}
+
+.studio-contact {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 95px 8% 110px;
+  background: #10110f;
+  color: var(--ivory);
+}
+
+@media (max-width:1050px) {
+  .studio-contact {
+    padding-left: 6%;
+    padding-right: 6%;
+  }
+
+}
+
+@media (max-width:760px) {
+  .studio-contact {
+    padding: 65px 7%;
+  }
+
+}
+
+
+/* Ambient movement behind the story; the foreground copy stays still. */
+.story-background{animation:story-breathe 24s ease-in-out infinite alternate;transform-origin:center}
+@keyframes story-breathe{from{transform:scale(1)}to{transform:scale(1.045)}}
+@media(prefers-reduced-motion:reduce){.story-background{animation:none}}
+
+/* Let more of the artist photograph show through the story overlay. */
+.story-overlay{background:linear-gradient(90deg,#05060580,#05060566 50%,#05060580),linear-gradient(0deg,#05060544,transparent 55%)}
+.story-content>p:not(.eyebrow){text-shadow:0 2px 10px #000b}
+@media(max-width:760px){.story-overlay{background:#0506058c}}

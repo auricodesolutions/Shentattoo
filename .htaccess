@@ -1,0 +1,12 @@
+DirectoryIndex index.html index.php
+Options -Indexes
+RewriteEngine On
+RewriteRule ^sitemap\.xml$ api/sitemap.php [L]
+RewriteRule ^shop/([^/]+)/?$ api/product_page.php?slug=$1 [L,QSA]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(work|reviews|booking)/?$ index.html [L]
+
+
+ErrorDocument 404 /404.php
+
